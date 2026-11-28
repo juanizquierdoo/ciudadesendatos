@@ -167,3 +167,30 @@ footer{background:var(--navy);color:var(--pie-fg);font-size:13px;line-height:1.6
 .pie ul{list-style:none;margin:0;padding:0}
 .pie li{margin:0 0 6px;font-size:14px}
 .pie li a:hover{text-decoration:underline}
+
+.menu-btn{flex:none;width:40px;height:40px;margin-left:-8px;margin-right:-12px;padding:0;border:0;border-radius:6px;background:transparent;color:var(--nav-fg);cursor:pointer;display:grid;place-items:center}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:22px;height:2px;border-radius:1px;background:currentColor;position:relative;content:""}
+.menu-btn span::before{position:absolute;top:-7px}.menu-btn span::after{position:absolute;top:7px}
+.menu-btn:hover{background:rgba(255,255,255,.1)}
+.menu-btn:focus-visible{outline:3px solid var(--nav-hi);outline-offset:0}
+@media (max-width:480px){.menu-btn{margin-left:-6px;margin-right:-6px}.top nav a[href$="comunidades/"]{display:none}}
+/* en móvil «Comunidades» no cabe en la barra: sigue en el menú y en el pie */
+.menu{position:fixed;top:0;bottom:0;left:0;z-index:50;width:min(340px,86vw);overflow-y:auto;overscroll-behavior:contain;background:var(--bg);color:var(--ink);box-shadow:2px 0 24px rgba(0,0,0,.25);padding:0 0 calc(24px + env(safe-area-inset-bottom,0px));visibility:hidden;transform:translateX(-102%);transition:transform .2s ease,visibility 0s linear .2s;font-size:16px;line-height:1.4}
+.menu.abierto{visibility:visible;transform:none;transition:transform .2s ease}
+@media (prefers-reduced-motion:reduce){.menu,.menu.abierto{transition:none}}
+.menu-cab{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px;padding:env(safe-area-inset-top,0px) 12px 0 20px;box-sizing:content-box;background:var(--navy);color:var(--nav-fg)}
+.menu-cab .brand{color:var(--nav-fg);margin:0}
+.menu-x{width:40px;height:40px;border:0;border-radius:6px;background:transparent;color:var(--nav-fg);font:400 30px/1 system-ui,sans-serif;cursor:pointer}
+.menu-x:hover{background:rgba(255,255,255,.1)}
+.menu-x:focus-visible{outline:3px solid var(--nav-hi);outline-offset:0}
+.menu-grupo{padding:14px 20px 4px;border-bottom:1px solid var(--line)}
+.menu-tit,.menu-grupo summary{margin:0 0 4px;color:var(--muted);font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.menu-grupo summary{cursor:pointer;padding:4px 0 10px;list-style-position:inside}
+.menu-grupo summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.menu ul{list-style:none;margin:0 0 8px;padding:0}
+.menu li a{display:block;padding:9px 10px;margin:0 -10px;border-radius:6px;color:var(--ink)}
+.menu li a:hover{background:var(--tint);color:var(--acc)}
+.menu li a[aria-current="page"]{background:var(--tint);color:var(--acc);font-weight:600;box-shadow:inset 3px 0 0 var(--acc)}
+.menu-fondo{position:fixed;inset:0;z-index:45;background:rgba(12,34,64,.45);opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s linear .2s}
+.menu-fondo.abierto{opacity:1;visibility:visible;transition:opacity .2s}
+html.menu-abierto,html.menu-abierto body{overflow:hidden}

@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 28/11/2026: menú lateral con todas las secciones (petición de Juan)
+- Botón de tres rayas arriba a la izquierda en todas las páginas (193). Abre un panel lateral con: Inicio, Todas las ciudades, Comunidades autónomas; Herramientas (mapa de precios, comparador, «¿Dónde puedo vivir con mi sueldo?»); los 10 rankings; y «Dónde alquilar más barato» (las 11 páginas por provincia, plegado).
+- Nuevo módulo `menu_lateral.py`. `generar_web.py` solo lo llama (botón y panel en `cabecera()`, CSS y JS añadidos a los de siempre, `preparar()` en `main()`). Los rankings nuevos aparecen solos en el menú.
+- SEO: son enlaces `<a href>` normales escritos en el HTML; el JavaScript solo abre y cierra. Accesibilidad: aria-expanded, Esc cierra, el foco vuelve al botón, el Tabulador no se sale del panel, la página actual se marca. En móvil (menos de 480 px) el enlace «Comunidades» de la barra se oculta porque no cabía; sigue en el menú y en el pie.
+- Tests: nuevo `tests/test_menu.py` (menú en todas las páginas, enlaces válidos, mismo menú en todas). `test_alquiler_barato.py` ignora el menú al comprobar qué ficha enlaza qué provincia. 29 OK, 0 FALLA.
+- Probado en Chrome real (sin interfaz) a 1280 px y 390 px: abrir, cerrar con Esc, clic fuera y enlace, foco, Tabulador, página actual, sin scroll horizontal ni errores de JavaScript: 28 de 28 OK. La web no tiene modo oscuro (está fijada en claro); el menú usa las mismas variables de color, así que se adaptará si algún día se activa.
+
 ## 27/11/2026: fichas «Rastreada: actualmente sin indexar» (Search Console)
 - Search Console marcaba 9 fichas como rastreadas sin indexar (Marbella, Zaragoza, Arganda del Rey, Lugo, Castelldefels, Gijón, Reus, Getxo y Jerez), rastreadas del 23 al 25/11.
 - Diagnóstico (comparadas con las 151 fichas): ningún error técnico (canonical propio, sin noindex, en el sitemap, mismo número de enlaces internos que el resto: 12-19 desde otras páginas, mediana 16). Tampoco son más cortas ni más repetidas que las indexadas: su texto propio (5-gramas que no comparten con más de 3 fichas) va del 8 % al 20 %, con mediana del 13 % en todas las fichas. Conclusión: es la cola normal de Google en una web de una semana, no un fallo de estas páginas.

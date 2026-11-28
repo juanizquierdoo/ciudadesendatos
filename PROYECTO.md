@@ -161,3 +161,6 @@ En paralelo, cuando Juan tenga el dominio: Fase 1 (publicar en GitHub Pages, pá
 ## Fase 3: precio de compra (28/11/2026)
 - Módulo 2 = valor tasado de la vivienda (B-50), `precio_vivienda.py` + `tests/test_precio_vivienda.py`. Para actualizar cada trimestre: Juan baja de nuevo `35103500.xls` a datos_originales/, `python precio_vivienda.py --extraer` (necesita xlrd), cambiar DESCARGA y PUBLICADO, `python actualizar.py --desde 4`.
 - Siguiente: medir (B-48, B-51); módulo 3 posible: población por edades.
+
+## Menú lateral (28/11/2026)
+- Hecho B-52 (petición de Juan): botón de tres rayas en la cabecera de todas las páginas que abre un panel con todas las secciones. `menu_lateral.py` es el módulo completo; `generar_web.py` solo lo llama. Para añadir un enlace: una línea en `_grupos()`; los rankings nuevos salen solos (nombre corto en `CORTOS`). Test: `tests/test_menu.py`.

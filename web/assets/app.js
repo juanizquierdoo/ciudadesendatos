@@ -69,3 +69,38 @@ if(el){
   paint();show(M.media,-1);
 }
 })();
+
+// menú lateral (menu_lateral.py): abre y cierra el panel; los enlaces ya están en el HTML
+(function(){
+var b=document.querySelector(".menu-btn"),m=document.getElementById("menu");
+if(!b||!m)return;
+var f=document.querySelector(".menu-fondo"),h=document.documentElement;
+var aqui=location.pathname.replace(/index\.html$/,"");
+m.querySelectorAll("a[href]").forEach(function(a){
+  var u=new URL(a.getAttribute("href"),location.href);
+  if(!u.hash&&u.pathname.replace(/index\.html$/,"")===aqui){a.setAttribute("aria-current","page");var d=a.closest("details");if(d)d.open=true}
+});
+function abierto(){return b.getAttribute("aria-expanded")==="true"}
+function poner(si,foco){
+  b.setAttribute("aria-expanded",String(si));b.setAttribute("aria-label",si?"Cerrar menú":"Abrir menú");
+  m.classList.toggle("abierto",si);if(f)f.classList.toggle("abierto",si);h.classList.toggle("menu-abierto",si);
+  if(si){var a=m.querySelector('[aria-current="page"]')||m.querySelector("a[href]");setTimeout(function(){a.focus()},30)}
+  else if(foco!==false)b.focus();
+}
+b.addEventListener("click",function(){poner(!abierto())});
+document.querySelectorAll("[data-menu-cerrar]").forEach(function(x){x.addEventListener("click",function(){poner(false)})});
+// los enlaces a la misma página (#ciudades en la portada) cierran el menú
+m.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(a)poner(false,false)});
+document.addEventListener("keydown",function(e){
+  if(!abierto())return;
+  if(e.key==="Escape"){e.preventDefault();poner(false);return}
+  if(e.key!=="Tab")return;
+  var fs=Array.prototype.filter.call(m.querySelectorAll("a[href],button,summary"),function(x){var d=x.closest("details");return x.tagName==="SUMMARY"||!d||d.open});
+  if(!fs.length)return;
+  var p=fs[0],u=fs[fs.length-1];
+  if(e.shiftKey&&document.activeElement===p){e.preventDefault();u.focus()}
+  else if(!e.shiftKey&&document.activeElement===u){e.preventDefault();p.focus()}
+});
+// volver a una página con el menú abierto (botón Atrás): cerrado
+addEventListener("pageshow",function(){if(abierto())poner(false,false)});
+})();

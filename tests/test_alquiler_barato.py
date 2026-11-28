@@ -59,6 +59,11 @@ err = [f"falta web/{r}" for r, v in rutas.items() if not v]
 if len(provs) < 5:
     err.append(f"solo {len(provs)} provincias con página (se esperaban al menos 5)")
 mapa = (WEB / "sitemap.xml").read_text(encoding="utf-8") if (WEB / "sitemap.xml").exists() else ""
+def sin_menu(html_):
+    """Quita el menú lateral (menu_lateral.py), que enlaza todas las páginas desde todas: aquí cuenta el enlace de la ficha."""
+    return re.sub(r'<nav id="menu".*?</nav>', "", html_, flags=re.S)
+
+
 for r in rutas:
     if mapa and f"/{r}</loc>" not in mapa:
         err.append(f"{r}: no está en el sitemap")
@@ -69,11 +74,11 @@ for cap, otras in provs:
     if f'href="../../{ab.CARPETA}/{cap["slug"]}/"' not in nac:
         err.append(f"el ranking por comunidad no enlaza {cap['slug']}")
     for c in [cap] + otras:
-        if f'href="../{ab.CARPETA}/{cap["slug"]}/"' not in leer(f"{c['slug']}/"):
+        if f'href="../{ab.CARPETA}/{cap["slug"]}/"' not in sin_menu(leer(f"{c['slug']}/")):
             err.append(f"la ficha de {c['slug']} no enlaza {ab.CARPETA}/{cap['slug']}/")
 con_pag = {c["slug"] for cap, otras in provs for c in [cap] + otras}
 for c in todas:
-    if c["slug"] not in con_pag and f'href="../{ab.CARPETA}/' in leer(f"{c['slug']}/"):
+    if c["slug"] not in con_pag and f'href="../{ab.CARPETA}/' in sin_menu(leer(f"{c['slug']}/")):
         err.append(f"la ficha de {c['slug']} enlaza una página de provincia que no es la suya")
 comprobar(f"{len(rutas)} páginas (1 por comunidad + {len(provs)} por provincia) en sitemap, portada y fichas", err)
 
