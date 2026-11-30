@@ -31,6 +31,11 @@ DATOS = base / "datos_limpios" / "ciudades_nivel1.json"
 WEB = base / "web"
 
 BASE_URL = "https://ciudadesendatos.es"   # sin barra final. Vacío = sin sitemap ni canonical.
+# AdSense (30/11/2026). La etiqueta meta y ads.txt solo identifican la cuenta: no cargan nada ni ponen cookies.
+# El script de anuncios (adsbygoogle.js) sí conecta con Google y puede poner cookies, así que solo se añade
+# con paginas_legales.ANUNCIOS = True, que exige antes reescribir privacidad y cookies y tener el aviso de consentimiento.
+ADSENSE_CLIENTE = "ca-pub-9820756847717568"
+ADSENSE_ADS_TXT = "google.com, pub-9820756847717568, DIRECT, f08c47fec0942fa0"
 SITIO = "ciudadesendatos"
 DOMINIO = "ciudadesendatos.es"
 MIN_POB = "50.000"
@@ -325,12 +330,18 @@ def head(titulo, desc, root, ruta, ld=()):
              f'<link rel="apple-touch-icon" href="{root}apple-touch-icon.png">'
              if (RECURSOS / "favicon.svg").exists() else "")
     bloques = "".join(jsonld(x) for x in ld if x)
+    adsense = ""
+    if ADSENSE_CLIENTE:
+        adsense = f'<meta name="google-adsense-account" content="{ADSENSE_CLIENTE}">'
+        if paginas_legales.ANUNCIOS:
+            adsense += (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENTE}"'
+                        ' crossorigin="anonymous"></script>')
     return (f'<!doctype html><html lang="es"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">'
             f'<title>{esc(titulo)}</title><meta name="description" content="{esc(desc)}">'
             f'<meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}">'
             f'<meta property="og:type" content="website"><meta property="og:locale" content="es_ES">'
-            f'<meta property="og:site_name" content="{esc(SITIO)}">{extra}{icono}'
+            f'<meta property="og:site_name" content="{esc(SITIO)}">{adsense}{extra}{icono}'
             f'<link rel="stylesheet" href="{root}assets/estilo.css?v={VERSION_ASSETS}">{bloques}</head><body>')
 
 
@@ -1246,6 +1257,9 @@ def main():
     if BASE_URL:
         # GitHub Pages: dominio propio (sin https:// ni barra)
         escribir(WEB / "CNAME", BASE_URL.split("://", 1)[1] + "\n")
+    if ADSENSE_ADS_TXT:
+        # ads.txt en la raíz: dice qué cuenta de AdSense puede vender anuncios en este dominio
+        escribir(WEB / "ads.txt", ADSENSE_ADS_TXT + "\n")
 
     print(f"Web generada en: {WEB}")
     print(f"  Páginas de ciudad: {len(todas)} (omitidas por falta de datos: {omitidas})")
