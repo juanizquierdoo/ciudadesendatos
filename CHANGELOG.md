@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 30/11/2026: cabeceras de tabla alineadas con su columna (petición de Juan)
+- En las tablas numeradas (rankings de distritos y de ciudades, y «Dónde alquilar más barato») la cabecera de la tercera columna («Ciudad», «Provincia» o «Tipo») salía alineada a la derecha y los datos a la izquierda. Una línea de CSS en `generar_web.py` la alinea a la izquierda.
+- Comprobado en el navegador sobre la web publicada con el CSS nuevo, a ancho de ordenador y a 375 px: en las 7 columnas la cabecera y las celdas tienen la misma alineación; «Ciudad» empieza en el mismo píxel que los nombres. Tests: 29 OK, 0 FALLA.
+
 ## 28/11/2026: menú lateral con todas las secciones (petición de Juan)
 - Botón de tres rayas arriba a la izquierda en todas las páginas (193). Abre un panel lateral con: Inicio, Todas las ciudades, Comunidades autónomas; Herramientas (mapa de precios, comparador, «¿Dónde puedo vivir con mi sueldo?»); los 10 rankings; y «Dónde alquilar más barato» (las 11 páginas por provincia, plegado).
 - Nuevo módulo `menu_lateral.py`. `generar_web.py` solo lo llama (botón y panel en `cabecera()`, CSS y JS añadidos a los de siempre, `preparar()` en `main()`). Los rankings nuevos aparecen solos en el menú.

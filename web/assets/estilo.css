@@ -89,7 +89,7 @@ thead th[aria-sort="ascending"] button::after{content:" ▲";font-size:11px}
 thead th[aria-sort="descending"] button::after{content:" ▼";font-size:11px}
 tbody th{font-weight:600}
 tbody tr:hover{background:var(--surface)}
-.numbered th:nth-child(2),.numbered td:nth-child(3){text-align:left}
+.numbered th:nth-child(2),.numbered th:nth-child(3),.numbered td:nth-child(3){text-align:left}
 .zona{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:2px;max-width:34ch}
 .meter{display:grid;grid-template-columns:1fr 62px;gap:10px;align-items:center;min-width:170px}
 .track{height:9px;background:var(--track);border-radius:5px;overflow:hidden}
