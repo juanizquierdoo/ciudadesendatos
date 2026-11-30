@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 30/11/2026: AdSense, verificación del sitio (petición de Juan)
+- Todas las páginas (194) llevan en el <head> la etiqueta meta `google-adsense-account` (ca-pub-9820756847717568) y la web tiene `/ads.txt` con la línea de la cuenta. Constantes ADSENSE_CLIENTE y ADSENSE_ADS_TXT en `generar_web.py`.
+- El script de anuncios (adsbygoogle.js) NO se publica todavía: solo se añade con `paginas_legales.ANUNCIOS = True`, porque conecta con Google y puede poner cookies, y la política de cookies dice que no hay ninguna. Verificación en AdSense con el método «Etiqueta meta».
+- Antes de activar anuncios: aviso de consentimiento certificado (AdSense > Privacidad y mensajes, con botón «No consentir»), NIF y domicilio, y nuevos textos de cookies y privacidad (propuesta sin aplicar en la carpeta del proyecto: adsense/propuesta_cookies_privacidad.md).
+- Test nuevo `tests/test_adsense.py`. Tests: 31 OK, 0 FALLA.
+
 ## 30/11/2026: descarga de datos en CSV y JSON (Fase 2, B-54)
 - Nueva página /descargar-datos/ con 4 ficheros: `ciudadesendatos-ciudades.csv` (151 ciudades, 30 columnas: alquiler, renta, población, paro y valor tasado), `ciudadesendatos-distritos.csv` (843 distritos), `ciudadesendatos-evolucion.csv` (2.416 filas, una por ciudad y año, 2011-2026) y `ciudadesendatos.json` (todo junto, con fuentes, licencias, fechas y la descripción de cada columna). Además, `LEEME.txt` con la licencia y la cita.
 - La página explica cada columna, cómo abrir los ficheros (Excel, Google Sheets, pandas y R), cómo citar y la cita, fecha y licencia de cada fuente. Dataset de schema.org con `distribution` (para Google Dataset Search). Enlazada desde la portada, el menú lateral («Herramientas») y el pie de todas las páginas; en el sitemap.
