@@ -164,3 +164,11 @@ En paralelo, cuando Juan tenga el dominio: Fase 1 (publicar en GitHub Pages, pá
 
 ## Menú lateral (28/11/2026)
 - Hecho B-52 (petición de Juan): botón de tres rayas en la cabecera de todas las páginas que abre un panel con todas las secciones. `menu_lateral.py` es el módulo completo; `generar_web.py` solo lo llama. Para añadir un enlace: una línea en `_grupos()`; los rankings nuevos salen solos (nombre corto en `CORTOS`). Test: `tests/test_menu.py`.
+
+## Fase 2: descarga de datos en CSV y JSON (30/11/2026)
+- Hecho B-54 (aprobado por Juan): `descarga_datos.py` genera /descargar-datos/ con 4 ficheros (ciudades, distritos y evolución año a año en CSV; todo junto en JSON con metadatos) y LEEME.txt. `generar_web.py` solo lo importa (tarjeta en la portada, enlace en el pie y generar() en main()); el menú lo enlaza en «Herramientas». Test: `tests/test_descarga_datos.py`.
+- Formato CSV para Excel en español: «;», coma decimal y UTF-8 con BOM. Las URL de los ficheros no llevan año: no cambian al actualizar.
+- Reglas: menos de 30 inmuebles = alquiler vacío; 30-99 = `pocos_datos`. Solo nombres de distrito oficiales: los barrios de OSM (ODbL) y de Málaga (CC BY-SA) no van en los ficheros, para que todo se publique con CC BY 4.0.
+- Para añadir el dato de un módulo nuevo: una línea en `COL_CIUDADES` (o `COL_DISTRITOS`); el CSV, el JSON y el diccionario de la página salen de ahí.
+- Con esto la Fase 2 queda completa (el mapa nacional se hizo como /mapa/, B-44). Siguiente: medir (B-55).
+

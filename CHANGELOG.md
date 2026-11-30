@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 30/11/2026: descarga de datos en CSV y JSON (Fase 2, B-54)
+- Nueva página /descargar-datos/ con 4 ficheros: `ciudadesendatos-ciudades.csv` (151 ciudades, 30 columnas: alquiler, renta, población, paro y valor tasado), `ciudadesendatos-distritos.csv` (843 distritos), `ciudadesendatos-evolucion.csv` (2.416 filas, una por ciudad y año, 2011-2026) y `ciudadesendatos.json` (todo junto, con fuentes, licencias, fechas y la descripción de cada columna). Además, `LEEME.txt` con la licencia y la cita.
+- La página explica cada columna, cómo abrir los ficheros (Excel, Google Sheets, pandas y R), cómo citar y la cita, fecha y licencia de cada fuente. Dataset de schema.org con `distribution` (para Google Dataset Search). Enlazada desde la portada, el menú lateral («Herramientas») y el pie de todas las páginas; en el sitemap.
+- Sin datos nuevos: todo sale de ciudades_nivel1.json con las reglas de siempre (menos de 30 inmuebles = alquiler vacío; 30-99 = `pocos_datos`). Solo se publican los nombres de distrito oficiales; los barrios de OpenStreetMap (ODbL) y de Málaga (CC BY-SA) no van en los ficheros, para que el conjunto tenga una sola licencia (CC BY 4.0). No es asesoramiento legal.
+- Tests: nuevo `tests/test_descarga_datos.py` (9 comprobaciones: formato, filas, valores de referencia, fiabilidad, sin nan/códigos postales/OSM, evolución, licencias y fuentes, página y enlaces). Valores de referencia OK en CSV y JSON. Página revisada en Chrome a 1280 y 390 px. No probado: abrir los CSV en un Excel real (Juan).
+
 ## 30/11/2026: cabeceras de tabla alineadas con su columna (petición de Juan)
 - En las tablas numeradas (rankings de distritos y de ciudades, y «Dónde alquilar más barato») la cabecera de la tercera columna («Ciudad», «Provincia» o «Tipo») salía alineada a la derecha y los datos a la izquierda. Una línea de CSS en `generar_web.py` la alinea a la izquierda.
 - Comprobado en el navegador sobre la web publicada con el CSS nuevo, a ancho de ordenador y a 375 px: en las 7 columnas la cabecera y las celdas tienen la misma alineación; «Ciudad» empieza en el mismo píxel que los nombres. Tests: 29 OK, 0 FALLA.

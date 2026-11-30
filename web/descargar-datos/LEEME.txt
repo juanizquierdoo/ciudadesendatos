@@ -1,0 +1,25 @@
+﻿ciudadesendatos: datos abiertos
+===============================
+
+Explicación de cada columna: https://ciudadesendatos.es/descargar-datos/
+Generado el 28/11/2026.
+
+ciudadesendatos-ciudades.csv: 151 ciudades, una fila por ciudad.
+ciudadesendatos-distritos.csv: 843 distritos.
+ciudadesendatos-evolucion.csv: 2416 filas, una por ciudad y año.
+ciudadesendatos.json: todo junto, con metadatos.
+
+CSV: separador «;», coma decimal, UTF-8. Se abren con doble clic en Excel.
+Python: pandas.read_csv(fichero, sep=';', decimal=',', dtype={'cod_ine': str})
+
+Licencia: los datos elaborados por ciudadesendatos se publican con CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Puedes usarlos, también con fines comerciales, citando la fuente.
+Cómo citar: ciudadesendatos (2024), https://ciudadesendatos.es/descargar-datos/, con datos del Ministerio de Vivienda y Agenda Urbana (SERPAVI), del INE (ADRH), del SEPE y del Ministerio de Transportes y Movilidad Sostenible.
+
+Fuentes:
+- Alquiler: Ministerio de Vivienda y Agenda Urbana, Sistema Estatal de Referencia del Precio del Alquiler de Vivienda (SERPAVI). Cita: «Origen de los datos: Ministerio de Vivienda y Agenda Urbana». Datos de 2024; actualizado el 08/07/2026. Licencia: Reutilización permitida, también comercial (aviso legal de mivau.gob.es).
+- Renta y población: INE, Atlas de Distribución de Renta de los Hogares (ADRH). Cita: «Elaboración propia con datos extraídos del sitio web del INE: www.ine.es». Datos de 2024; actualizado el 19/10/2026. Licencia: CC BY 4.0.
+- Paro registrado: Servicio Público de Empleo Estatal (SEPE), Paro registrado por municipio. Cita: «Fuente: Servicio Público de Empleo Estatal (SEPE)». Datos de octubre de 2026; actualizado el 27/11/2026. Licencia: CC BY 4.0.
+- Precio de compra: Ministerio de Transportes y Movilidad Sostenible, Boletín Estadístico, valor tasado de la vivienda libre. Cita: «Origen de los datos: Ministerio de Transportes y Movilidad Sostenible». Datos de segundo trimestre de 2026; actualizado el 09/10/2026. Licencia: Reutilización permitida, también comercial (aviso legal de transportes.gob.es).
+
+Celda vacía = dato no disponible. El alquiler no se publica si la muestra tiene menos de 30 inmuebles.
+Los indicadores combinados (alquiler sobre la renta, parados por cada 100 habitantes, rentabilidad bruta) son estimaciones propias y aproximadas. ciudadesendatos no está vinculada al INE, a los Ministerios de Vivienda y de Transportes ni al SEPE.

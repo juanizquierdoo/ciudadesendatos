@@ -1,0 +1,844 @@
+﻿cod_ine_distrito;cod_ine;ciudad;numero_distrito;nombre_oficial;renta_neta_media_hogar_eur;renta_neta_media_persona_eur;alquiler_mediano_mes_eur;alquiler_eur_m2;superficie_mediana_m2;inmuebles_muestra;fiabilidad_alquiler;alquiler_sobre_renta_pct;url_ficha
+2807901;28079;Madrid;1;Centro;47580;23342;950;17,7;55;20518;ok;24;https://ciudadesendatos.es/madrid/
+2807902;28079;Madrid;2;Arganzuela;56059;24214;950;15,97;63;16437;ok;20,3;https://ciudadesendatos.es/madrid/
+2807903;28079;Madrid;3;Retiro;68718;28611;1100;16,04;72;10267;ok;19,2;https://ciudadesendatos.es/madrid/
+2807904;28079;Madrid;4;Salamanca;73257;31558;1158,71;18,31;65;17072;ok;19;https://ciudadesendatos.es/madrid/
+2807905;28079;Madrid;5;Chamartín;84608;34254;1125,72;17,07;68;15758;ok;16;https://ciudadesendatos.es/madrid/
+2807906;28079;Madrid;6;Tetuán;49081;20548;875;16,08;56;20271;ok;21,4;https://ciudadesendatos.es/madrid/
+2807907;28079;Madrid;7;Chamberí;69554;31130;1175;18,55;64;19653;ok;20,3;https://ciudadesendatos.es/madrid/
+2807908;28079;Madrid;8;Fuencarral-El Pardo;66399;24814;995,3;13,77;77;20653;ok;18;https://ciudadesendatos.es/madrid/
+2807909;28079;Madrid;9;Moncloa-Aravaca;78023;30198;1050;15,5;69;10848;ok;16,1;https://ciudadesendatos.es/madrid/
+2807910;28079;Madrid;10;Latina;40384;15960;750;11,54;66;19942;ok;22,3;https://ciudadesendatos.es/madrid/
+2807911;28079;Madrid;11;Carabanchel;38887;14305;731,28;11,76;63;21978;ok;22,6;https://ciudadesendatos.es/madrid/
+2807912;28079;Madrid;12;Usera;37328;12910;727,7;11,18;66;9408;ok;23,4;https://ciudadesendatos.es/madrid/
+2807913;28079;Madrid;13;Puente de Vallecas;35023;12754;700;11,48;60;16332;ok;24;https://ciudadesendatos.es/madrid/
+2807914;28079;Madrid;14;Moratalaz;45450;18294;800;11,73;70;6250;ok;21,1;https://ciudadesendatos.es/madrid/
+2807915;28079;Madrid;15;Ciudad Lineal;50032;20022;824,08;13,28;64;22285;ok;19,8;https://ciudadesendatos.es/madrid/
+2807916;28079;Madrid;16;Hortaleza;66048;24770;1000;13,66;81;14435;ok;18,2;https://ciudadesendatos.es/madrid/
+2807917;28079;Madrid;17;Villaverde;37328;12792;687,5;10,26;66;9599;ok;22,1;https://ciudadesendatos.es/madrid/
+2807918;28079;Madrid;18;Villa de Vallecas;42218;15988;770;11,87;72;7904;ok;21,9;https://ciudadesendatos.es/madrid/
+2807919;28079;Madrid;19;Vicálvaro;46175;16976;800;11,01;76;5348;ok;20,8;https://ciudadesendatos.es/madrid/
+2807920;28079;Madrid;20;San Blas-Canillejas;47359;17794;807,17;12,69;67;11435;ok;20,5;https://ciudadesendatos.es/madrid/
+2807921;28079;Madrid;21;Barajas;61417;23461;929,17;13,1;80;4054;ok;18,2;https://ciudadesendatos.es/madrid/
+0801901;08019;Barcelona;1;Ciutat Vella;35807;14323;844;15,55;55;9318;ok;28,3;https://ciudadesendatos.es/barcelona/
+0801902;08019;Barcelona;2;Eixample;54371;22884;1063,8;14,27;76;26768;ok;23,5;https://ciudadesendatos.es/barcelona/
+0801903;08019;Barcelona;3;Sants-Montjuïc;43045;17601;860,36;13,5;65;15696;ok;24;https://ciudadesendatos.es/barcelona/
+0801904;08019;Barcelona;4;Les Corts;67001;27533;1100;14,91;76;7421;ok;19,7;https://ciudadesendatos.es/barcelona/
+0801905;08019;Barcelona;5;Sarrià-Sant Gervasi;85131;32927;1231,99;15,38;85;13567;ok;17,4;https://ciudadesendatos.es/barcelona/
+0801906;08019;Barcelona;6;Gràcia;50808;22141;943,25;14,39;68;13252;ok;22,3;https://ciudadesendatos.es/barcelona/
+0801907;08019;Barcelona;7;Horta-Guinardó;43921;18022;800;12,67;63;14556;ok;21,9;https://ciudadesendatos.es/barcelona/
+0801908;08019;Barcelona;8;Nou Barris;37273;14599;728,38;12,03;60;11991;ok;23,5;https://ciudadesendatos.es/barcelona/
+0801909;08019;Barcelona;9;Sant Andreu;44338;17788;815,83;12,31;67;10367;ok;22,1;https://ciudadesendatos.es/barcelona/
+0801910;08019;Barcelona;10;Sant Martí;46303;18672;891,15;13,35;69;17936;ok;23,1;https://ciudadesendatos.es/barcelona/
+4625001;46250;València;1;Ciutat Vella;52638;23075;800;10,9;78;3166;ok;18,2;https://ciudadesendatos.es/valencia/
+4625002;46250;València;2;l'Eixample;59551;24719;824,41;9,51;91;4270;ok;16,6;https://ciudadesendatos.es/valencia/
+4625003;46250;València;3;Extramurs;48844;20437;740;8,7;85;4629;ok;18,2;https://ciudadesendatos.es/valencia/
+4625004;46250;València;4;Campanar;47520;18422;736,04;8,51;91;3046;ok;18,6;https://ciudadesendatos.es/valencia/
+4625005;46250;València;5;la Saïdia;38499;15929;649,89;8,03;80;4073;ok;20,3;https://ciudadesendatos.es/valencia/
+4625006;46250;València;6;el Pla del Real;64550;24861;850;9,42;95;2903;ok;15,8;https://ciudadesendatos.es/valencia/
+4625007;46250;València;7;l'Olivereta;34352;13546;600;7,03;84;3974;ok;21;https://ciudadesendatos.es/valencia/
+4625008;46250;València;8;Patraix;40470;16496;621;6,97;91;3742;ok;18,4;https://ciudadesendatos.es/valencia/
+4625009;46250;València;9;Jesús;36065;14377;600;7,23;83;4001;ok;20;https://ciudadesendatos.es/valencia/
+4625010;46250;València;10;Quatre Carreres;39698;15761;675;7,59;91;5810;ok;20,4;https://ciudadesendatos.es/valencia/
+4625011;46250;València;11;Poblats Marítims;35759;14495;650;8,35;77;3645;ok;21,8;https://ciudadesendatos.es/valencia/
+4625012;46250;València;12;Camins al Grau;43089;16822;726,76;8,79;82;5264;ok;20,2;https://ciudadesendatos.es/valencia/
+4625013;46250;València;13;Algirós;43011;18227;800;8,88;95;4093;ok;22,3;https://ciudadesendatos.es/valencia/
+4625014;46250;València;14;Benimaclet;42832;18039;714;8,53;86;3480;ok;20;https://ciudadesendatos.es/valencia/
+4625015;46250;València;15;Rascanya;37364;13684;596,74;7,69;77;4046;ok;19,2;https://ciudadesendatos.es/valencia/
+4625016;46250;València;16;Benicalap;37355;14263;600;7,62;79;3416;ok;19,3;https://ciudadesendatos.es/valencia/
+4625017;46250;València;17;Pobles del Nord;47897;18042;516;5,87;100;228;ok;12,9;https://ciudadesendatos.es/valencia/
+4625018;46250;València;18;Pobles de l'Oest;34219;13031;521,98;6,25;85;854;ok;18,3;https://ciudadesendatos.es/valencia/
+4625019;46250;València;19;Pobles del Sud;36809;14613;525;6,37;87;1102;ok;17,1;https://ciudadesendatos.es/valencia/
+5029701;50297;Zaragoza;1;;35559;16121;528,51;8,33;65;5309;ok;17,8;https://ciudadesendatos.es/zaragoza/
+5029702;50297;Zaragoza;2;;54210;24250;648,85;8,56;76;4910;ok;14,4;https://ciudadesendatos.es/zaragoza/
+5029703;50297;Zaragoza;3;;35831;15044;522,42;7,69;69;11250;ok;17,5;https://ciudadesendatos.es/zaragoza/
+5029704;50297;Zaragoza;4;;51620;20831;630;7,98;80;6505;ok;14,6;https://ciudadesendatos.es/zaragoza/
+5029705;50297;Zaragoza;5;;35850;15580;518,5;7,75;68;6560;ok;17,4;https://ciudadesendatos.es/zaragoza/
+5029706;50297;Zaragoza;6;;33240;14075;485,1;7,66;63;3764;ok;17,5;https://ciudadesendatos.es/zaragoza/
+5029707;50297;Zaragoza;7;;41089;17594;511,88;7,58;65;1674;ok;14,9;https://ciudadesendatos.es/zaragoza/
+5029708;50297;Zaragoza;8;;45925;16982;538,61;7,5;76;2422;ok;14,1;https://ciudadesendatos.es/zaragoza/
+5029709;50297;Zaragoza;9;;36233;14727;480;7,35;66;2906;ok;15,9;https://ciudadesendatos.es/zaragoza/
+5029710;50297;Zaragoza;10;;41925;16645;565;7,29;78;6785;ok;16,2;https://ciudadesendatos.es/zaragoza/
+5029711;50297;Zaragoza;11;;46435;17255;530,04;6,39;84;723;ok;13,7;https://ciudadesendatos.es/zaragoza/
+5029712;50297;Zaragoza;12;;40628;15777;450;5,93;77;629;ok;13,3;https://ciudadesendatos.es/zaragoza/
+4109101;41091;Sevilla;1;;48973;22106;705,81;10,71;68;5448;ok;17,3;https://ciudadesendatos.es/sevilla/
+4109102;41091;Sevilla;2;;32039;13301;600;8,67;67;5011;ok;22,5;https://ciudadesendatos.es/sevilla/
+4109103;41091;Sevilla;3;;54725;22336;800;10,11;83;3455;ok;17,5;https://ciudadesendatos.es/sevilla/
+4109104;41091;Sevilla;4;;27560;10503;516,67;8,09;68;2601;ok;22,5;https://ciudadesendatos.es/sevilla/
+4109105;41091;Sevilla;5;;42620;16405;724,17;9,61;79;3841;ok;20,4;https://ciudadesendatos.es/sevilla/
+4109106;41091;Sevilla;6;;42701;18351;698,55;10,08;69;3516;ok;19,6;https://ciudadesendatos.es/sevilla/
+4109107;41091;Sevilla;7;;32759;12841;567;7,37;79;1375;ok;20,8;https://ciudadesendatos.es/sevilla/
+4109108;41091;Sevilla;8;;40910;16874;675;9,02;75;2849;ok;19,8;https://ciudadesendatos.es/sevilla/
+4109109;41091;Sevilla;9;;37831;13975;632;7,55;92;2593;ok;20;https://ciudadesendatos.es/sevilla/
+4109110;41091;Sevilla;10;;47935;17584;722,85;8,77;82;2308;ok;18,1;https://ciudadesendatos.es/sevilla/
+4109111;41091;Sevilla;11;;61171;23355;800;9,12;91;1671;ok;15,7;https://ciudadesendatos.es/sevilla/
+2906701;29067;Málaga;1;;45981;21869;890,4;12,04;78;535;ok;23,2;https://ciudadesendatos.es/malaga/
+2906702;29067;Málaga;2;;61160;22048;909,17;10,63;98;2992;ok;17,8;https://ciudadesendatos.es/malaga/
+2906703;29067;Málaga;3;;39950;20045;735,56;12,48;59;357;ok;22,1;https://ciudadesendatos.es/malaga/
+2906704;29067;Málaga;4;;37476;15435;700;10,66;69;1171;ok;22,4;https://ciudadesendatos.es/malaga/
+2906705;29067;Málaga;5;;32400;15082;700;12,62;60,5;362;ok;25,9;https://ciudadesendatos.es/malaga/
+2906706;29067;Málaga;6;;32401;12451;620,04;9,42;73;2200;ok;23;https://ciudadesendatos.es/malaga/
+2906707;29067;Málaga;7;;33137;12290;650;9,15;73;4578;ok;23,5;https://ciudadesendatos.es/malaga/
+2906708;29067;Málaga;8;;40058;14321;795,84;9,32;99;4383;ok;23,8;https://ciudadesendatos.es/malaga/
+2906709;29067;Málaga;9;;36281;14875;704,17;8,95;80;5078;ok;23,3;https://ciudadesendatos.es/malaga/
+2906710;29067;Málaga;10;;36168;14076;700;9,46;78;3714;ok;23,2;https://ciudadesendatos.es/malaga/
+2906711;29067;Málaga;11;;43151;14920;741,75;9,44;92;371;ok;20,6;https://ciudadesendatos.es/malaga/
+3003001;30030;Murcia;1;;45510;17387;560;7,05;88;4180;ok;14,8;https://ciudadesendatos.es/murcia/
+3003002;30030;Murcia;2;;51262;19465;600;7,15;90;3801;ok;14;https://ciudadesendatos.es/murcia/
+3003003;30030;Murcia;3;;39759;14571;500;6,08;89;3005;ok;15,1;https://ciudadesendatos.es/murcia/
+3003004;30030;Murcia;4;;40663;14234;550;6,99;94;3883;ok;16,2;https://ciudadesendatos.es/murcia/
+3003005;30030;Murcia;5;;37804;13366;480,16;5,78;96;2508;ok;15,2;https://ciudadesendatos.es/murcia/
+3003006;30030;Murcia;6;;33869;11940;450;4,62;109;1209;ok;15,9;https://ciudadesendatos.es/murcia/
+3003007;30030;Murcia;7;;38375;13518;467,53;5,8;92;798;ok;14,6;https://ciudadesendatos.es/murcia/
+3003008;30030;Murcia;8;;31931;11667;453,01;5,97;93;291;ok;17;https://ciudadesendatos.es/murcia/
+0704001;07040;Palma;1;;62723;24183;890;11,63;83;2757;ok;17;https://ciudadesendatos.es/palma/
+0704002;07040;Palma;2;;53378;19643;814,45;10,89;80;9399;ok;18,3;https://ciudadesendatos.es/palma/
+0704003;07040;Palma;3;;49137;17518;800;9,09;92;6899;ok;19,5;https://ciudadesendatos.es/palma/
+0704004;07040;Palma;4;;43128;14318;735,42;8,72;86;9351;ok;20,5;https://ciudadesendatos.es/palma/
+0704005;07040;Palma;5;;47014;17535;800;11,02;80;3123;ok;20,4;https://ciudadesendatos.es/palma/
+3501601;35016;Las Palmas de Gran Canaria;1;;37717;14235;500;6,58;76;1718;ok;15,9;https://ciudadesendatos.es/las-palmas-de-gran-canaria/
+3501602;35016;Las Palmas de Gran Canaria;2;;47640;18498;613,5;8,04;78;5986;ok;15,5;https://ciudadesendatos.es/las-palmas-de-gran-canaria/
+3501603;35016;Las Palmas de Gran Canaria;3;;42148;17667;645,83;10,31;65;6644;ok;18,4;https://ciudadesendatos.es/las-palmas-de-gran-canaria/
+3501604;35016;Las Palmas de Gran Canaria;4;;41005;15600;567,78;7,39;83;5680;ok;16,6;https://ciudadesendatos.es/las-palmas-de-gran-canaria/
+3501605;35016;Las Palmas de Gran Canaria;5;;38425;13803;523,58;6,57;85;1319;ok;16,4;https://ciudadesendatos.es/las-palmas-de-gran-canaria/
+0301401;03014;Alacant/Alicante;1;;45636;21288;725;7,85;99;2202;ok;19,1;https://ciudadesendatos.es/alacant-alicante/
+0301402;03014;Alacant/Alicante;2;;32577;13662;584,56;6,71;90;2904;ok;21,5;https://ciudadesendatos.es/alacant-alicante/
+0301403;03014;Alacant/Alicante;3;;31314;11965;550;6,71;82;2868;ok;21,1;https://ciudadesendatos.es/alacant-alicante/
+0301404;03014;Alacant/Alicante;4;;43004;16095;727,28;9,02;85;4530;ok;20,3;https://ciudadesendatos.es/alacant-alicante/
+0301405;03014;Alacant/Alicante;5;;29472;10546;516,83;5,82;88;1166;ok;21;https://ciudadesendatos.es/alacant-alicante/
+0301406;03014;Alacant/Alicante;6;;38285;14556;600;6,52;96;2444;ok;18,8;https://ciudadesendatos.es/alacant-alicante/
+0301407;03014;Alacant/Alicante;7;;31010;12393;506,25;6,25;83;1635;ok;19,6;https://ciudadesendatos.es/alacant-alicante/
+0301408;03014;Alacant/Alicante;8;;39215;15466;631,25;6,67;100;1892;ok;19,3;https://ciudadesendatos.es/alacant-alicante/
+4802001;48020;Bilbao;1;Deustu;47604;20666;850;11,43;76,49;1761;ok;21,4;https://ciudadesendatos.es/bilbao/
+4802002;48020;Bilbao;2;Uribarri;42673;19304;750;11,34;65,84;1555;ok;21,1;https://ciudadesendatos.es/bilbao/
+4802003;48020;Bilbao;3;Otxarkoaga-Txurdinaga;39039;16520;743,63;11,06;60,09;583;ok;22,9;https://ciudadesendatos.es/bilbao/
+4802004;48020;Bilbao;4;Begoña;38998;17531;752,05;11,28;64,98;1442;ok;23,1;https://ciudadesendatos.es/bilbao/
+4802005;48020;Bilbao;5;Ibaiondo;41965;17833;767,52;10,77;72,17;2869;ok;21,9;https://ciudadesendatos.es/bilbao/
+4802006;48020;Bilbao;6;Abando;76565;32874;1005,7;13,7;76,27;2354;ok;15,8;https://ciudadesendatos.es/bilbao/
+4802007;48020;Bilbao;7;Errekalde;41711;17740;775;11,21;68,04;1951;ok;22,3;https://ciudadesendatos.es/bilbao/
+4802008;48020;Bilbao;8;Basurtu-Zorrotza;44366;19144;800;11,3;70,92;1214;ok;21,6;https://ciudadesendatos.es/bilbao/
+1402101;14021;Córdoba;1;;43215;16574;541,67;6,85;80;1840;ok;15;https://ciudadesendatos.es/cordoba/
+1402102;14021;Córdoba;2;;32330;13061;500;6,79;73;1887;ok;18,6;https://ciudadesendatos.es/cordoba/
+1402103;14021;Córdoba;3;;42836;17416;550;7,05;74;155;ok;15,4;https://ciudadesendatos.es/cordoba/
+1402104;14021;Córdoba;4;;34722;14459;500;7,12;76;287;ok;17,3;https://ciudadesendatos.es/cordoba/
+1402105;14021;Córdoba;5;;31493;12530;480;6,15;80;680;ok;18,3;https://ciudadesendatos.es/cordoba/
+1402106;14021;Córdoba;6;;44655;16933;600,41;7,8;84;3202;ok;16,1;https://ciudadesendatos.es/cordoba/
+1402107;14021;Córdoba;7;;49261;21661;550;7,51;73;477;ok;13,4;https://ciudadesendatos.es/cordoba/
+1402108;14021;Córdoba;8;;39580;16801;500;7,64;73;158;ok;15,2;https://ciudadesendatos.es/cordoba/
+1402109;14021;Córdoba;9;;28330;11466;450;6,46;66;946;ok;19,1;https://ciudadesendatos.es/cordoba/
+1402110;14021;Córdoba;10;;40179;16046;563,61;7,25;81;3204;ok;16,8;https://ciudadesendatos.es/cordoba/
+4718601;47186;Valladolid;1;;62910;29914;653,74;8,57;83;418;ok;12,5;https://ciudadesendatos.es/valladolid/
+4718602;47186;Valladolid;2;;49235;22020;575;6,9;86;1306;ok;14;https://ciudadesendatos.es/valladolid/
+4718603;47186;Valladolid;3;;47596;22167;580;7,26;83;746;ok;14,6;https://ciudadesendatos.es/valladolid/
+4718604;47186;Valladolid;4;;31612;13600;475;6,29;76;2891;ok;18;https://ciudadesendatos.es/valladolid/
+4718605;47186;Valladolid;5;;50718;24267;600;7,93;79;623;ok;14,2;https://ciudadesendatos.es/valladolid/
+4718606;47186;Valladolid;6;;31486;13835;480;6,39;77;2498;ok;18,3;https://ciudadesendatos.es/valladolid/
+4718607;47186;Valladolid;7;;36025;16380;525;7,09;75;1773;ok;17,5;https://ciudadesendatos.es/valladolid/
+4718608;47186;Valladolid;8;;30662;14385;490;6,95;71;2815;ok;19,2;https://ciudadesendatos.es/valladolid/
+4718609;47186;Valladolid;9;;47353;22350;596,15;7,42;79;924;ok;15,1;https://ciudadesendatos.es/valladolid/
+4718610;47186;Valladolid;10;;43947;18498;583,65;6,46;101;3720;ok;15,9;https://ciudadesendatos.es/valladolid/
+4718611;47186;Valladolid;11;;44331;18919;550;6,91;85;3368;ok;14,9;https://ciudadesendatos.es/valladolid/
+4718612;47186;Valladolid;12;;57170;20870;;;;19;no_mostrar;;https://ciudadesendatos.es/valladolid/
+3605701;36057;Vigo;1;;48976;21366;612,19;9,4;73;2867;ok;15;https://ciudadesendatos.es/vigo/
+3605702;36057;Vigo;2;;41017;17432;550;8,01;79;3611;ok;16,1;https://ciudadesendatos.es/vigo/
+3605703;36057;Vigo;3;;42609;17572;560,42;7,5;86;4276;ok;15,8;https://ciudadesendatos.es/vigo/
+3605704;36057;Vigo;4;;38026;15615;541,25;7,29;84;3738;ok;17,1;https://ciudadesendatos.es/vigo/
+3605705;36057;Vigo;5;;41075;15981;550;7,71;78;1057;ok;16,1;https://ciudadesendatos.es/vigo/
+3605706;36057;Vigo;6;;35143;14208;494,58;6,77;78;1864;ok;16,9;https://ciudadesendatos.es/vigo/
+3605707;36057;Vigo;7;;36711;14288;500;6,85;83;3354;ok;16,3;https://ciudadesendatos.es/vigo/
+3605708;36057;Vigo;8;;45055;14700;412;5,39;79;33;pocos_datos;11;https://ciudadesendatos.es/vigo/
+3605709;36057;Vigo;9;;47266;17176;608,85;7,21;96;537;ok;15,5;https://ciudadesendatos.es/vigo/
+0810101;08101;L'Hospitalet de Llobregat;1;;43254;16674;768,52;12,83;60;3589;ok;21,3;https://ciudadesendatos.es/l-hospitalet-de-llobregat/
+0810102;08101;L'Hospitalet de Llobregat;2;;35592;11893;725;13,43;53;4909;ok;24,4;https://ciudadesendatos.es/l-hospitalet-de-llobregat/
+0810103;08101;L'Hospitalet de Llobregat;3;;43826;16611;793,29;13;61;3249;ok;21,7;https://ciudadesendatos.es/l-hospitalet-de-llobregat/
+0810104;08101;L'Hospitalet de Llobregat;4;;34384;10843;691,48;13,4;50;3969;ok;24,1;https://ciudadesendatos.es/l-hospitalet-de-llobregat/
+0810105;08101;L'Hospitalet de Llobregat;5;;34955;12039;693;13,43;50;3535;ok;23,8;https://ciudadesendatos.es/l-hospitalet-de-llobregat/
+0810106;08101;L'Hospitalet de Llobregat;6;;38108;14574;750;10,51;71;1424;ok;23,6;https://ciudadesendatos.es/l-hospitalet-de-llobregat/
+3302401;33024;Gijón;1;;43094;20890;588,9;8;78;3256;ok;16,4;https://ciudadesendatos.es/gijon/
+3302402;33024;Gijón;2;;36284;18912;525;9,11;60;281;ok;17,4;https://ciudadesendatos.es/gijon/
+3302403;33024;Gijón;3;;46771;20703;605;8,4;80;2723;ok;15,5;https://ciudadesendatos.es/gijon/
+3302404;33024;Gijón;4;;35675;16199;500;7,04;77;1225;ok;16,8;https://ciudadesendatos.es/gijon/
+3302405;33024;Gijón;5;;31257;14069;458,33;6,57;74;2107;ok;17,6;https://ciudadesendatos.es/gijon/
+3302406;33024;Gijón;6;;33246;14455;485;6,67;77;2139;ok;17,5;https://ciudadesendatos.es/gijon/
+3302407;33024;Gijón;7;;32434;15063;485,33;6,96;73;5506;ok;18;https://ciudadesendatos.es/gijon/
+3302408;33024;Gijón;8;;36468;16619;520;6,84;80;2051;ok;17,1;https://ciudadesendatos.es/gijon/
+3302409;33024;Gijón;9;;52472;20795;500;7,22;81;264;ok;11,4;https://ciudadesendatos.es/gijon/
+0105901;01059;Vitoria-Gasteiz;1;;40445;18426;700,4;9,58;72,99;2759;ok;20,8;https://ciudadesendatos.es/vitoria-gasteiz/
+0105902;01059;Vitoria-Gasteiz;2;;50861;21433;775,43;9,3;83,39;1710;ok;18,3;https://ciudadesendatos.es/vitoria-gasteiz/
+0105903;01059;Vitoria-Gasteiz;3;;39462;17012;701,92;8,68;79,78;1706;ok;21,3;https://ciudadesendatos.es/vitoria-gasteiz/
+0105904;01059;Vitoria-Gasteiz;4;;42566;19628;721;9,63;74,08;1740;ok;20,3;https://ciudadesendatos.es/vitoria-gasteiz/
+0105905;01059;Vitoria-Gasteiz;5;;43538;17152;747,34;8,68;87,27;1362;ok;20,6;https://ciudadesendatos.es/vitoria-gasteiz/
+0105906;01059;Vitoria-Gasteiz;6;;56476;22402;516,53;7,43;69,28;44;pocos_datos;11;https://ciudadesendatos.es/vitoria-gasteiz/
+1503001;15030;A Coruña;1;;47992;22855;617,53;9,13;71;1583;ok;15,4;https://ciudadesendatos.es/a-coruna/
+1503002;15030;A Coruña;2;;39882;18130;539,83;7,59;72;3536;ok;16,2;https://ciudadesendatos.es/a-coruna/
+1503003;15030;A Coruña;3;;59562;26030;650;7,85;86;2572;ok;13,1;https://ciudadesendatos.es/a-coruna/
+1503004;15030;A Coruña;4;;33637;14538;475;6,49;74;3355;ok;16,9;https://ciudadesendatos.es/a-coruna/
+1503005;15030;A Coruña;5;;47158;19647;590;7,41;86;3057;ok;15;https://ciudadesendatos.es/a-coruna/
+1503006;15030;A Coruña;6;;33373;13910;473,98;6,2;76;2770;ok;17;https://ciudadesendatos.es/a-coruna/
+1503007;15030;A Coruña;7;;38873;16864;530;6,82;81;5460;ok;16,4;https://ciudadesendatos.es/a-coruna/
+1503008;15030;A Coruña;8;;39669;17042;501,37;7,25;77;1137;ok;15,2;https://ciudadesendatos.es/a-coruna/
+1503009;15030;A Coruña;9;;42745;16275;495,83;6,35;98;586;ok;13,9;https://ciudadesendatos.es/a-coruna/
+1503010;15030;A Coruña;10;;41987;17746;560;7,59;82,5;922;ok;16;https://ciudadesendatos.es/a-coruna/
+0306501;03065;Elx/Elche;1;;39499;14608;550;5,79;100;1617;ok;16,7;https://ciudadesendatos.es/elx-elche/
+0306502;03065;Elx/Elche;2;;39988;14542;511,25;5,98;95;1332;ok;15,3;https://ciudadesendatos.es/elx-elche/
+0306503;03065;Elx/Elche;3;;25039;9096;412,54;4,73;87;1287;ok;19,8;https://ciudadesendatos.es/elx-elche/
+0306504;03065;Elx/Elche;4;;29404;10924;451,5;5;96;704;ok;18,4;https://ciudadesendatos.es/elx-elche/
+0306505;03065;Elx/Elche;5;;32381;12786;475;4,95;97;1621;ok;17,6;https://ciudadesendatos.es/elx-elche/
+0306506;03065;Elx/Elche;6;;31128;11614;488,12;5,49;91;1290;ok;18,8;https://ciudadesendatos.es/elx-elche/
+0306507;03065;Elx/Elche;7;;36026;13812;477,8;5,96;82;1630;ok;15,9;https://ciudadesendatos.es/elx-elche/
+1808701;18087;Granada;1;;44766;20398;641,54;7,38;92;2203;ok;17,2;https://ciudadesendatos.es/granada/
+1808702;18087;Granada;2;;38345;16965;595;6,91;87;4774;ok;18,6;https://ciudadesendatos.es/granada/
+1808703;18087;Granada;3;;35330;14824;572,77;6,49;96;3702;ok;19,5;https://ciudadesendatos.es/granada/
+1808704;18087;Granada;4;;36143;19298;565,19;8,54;66;220;ok;18,8;https://ciudadesendatos.es/granada/
+1808705;18087;Granada;5;;34403;16399;500;7,37;67;48;pocos_datos;17,4;https://ciudadesendatos.es/granada/
+1808706;18087;Granada;6;;41182;17980;575;6,49;89;2040;ok;16,8;https://ciudadesendatos.es/granada/
+1808707;18087;Granada;7;;37458;16979;550;6,93;83;3382;ok;17,6;https://ciudadesendatos.es/granada/
+1808708;18087;Granada;8;;33509;14805;525;7,14;80;366;ok;18,8;https://ciudadesendatos.es/granada/
+1808709;18087;Granada;9;;45855;19021;594,99;6,93;89;892;ok;15,6;https://ciudadesendatos.es/granada/
+0827901;08279;Terrassa;1;;50455;20340;737,08;9,8;81;2795;ok;17,5;https://ciudadesendatos.es/terrassa/
+0827902;08279;Terrassa;2;;34229;11755;560,89;8,08;71;1134;ok;19,7;https://ciudadesendatos.es/terrassa/
+0827903;08279;Terrassa;3;;37777;14708;621,48;9,06;75;1714;ok;19,7;https://ciudadesendatos.es/terrassa/
+0827904;08279;Terrassa;4;;42877;16521;662,12;8,62;78;2455;ok;18,5;https://ciudadesendatos.es/terrassa/
+0827905;08279;Terrassa;5;;43494;17179;680;9,02;78;2727;ok;18,8;https://ciudadesendatos.es/terrassa/
+0827906;08279;Terrassa;6;;37212;13926;600;8,47;75;2080;ok;19,3;https://ciudadesendatos.es/terrassa/
+0827907;08279;Terrassa;7;;44257;15842;641,54;7,92;78;202;ok;17,4;https://ciudadesendatos.es/terrassa/
+0801501;08015;Badalona;1;;55662;22967;880;10,6;86;621;ok;19;https://ciudadesendatos.es/badalona/
+0801502;08015;Badalona;2;;42364;16575;750;10,25;72;1234;ok;21,2;https://ciudadesendatos.es/badalona/
+0801503;08015;Badalona;3;;50691;19621;875,17;11,72;79;1218;ok;20,7;https://ciudadesendatos.es/badalona/
+0801504;08015;Badalona;4;;45482;17232;770;10,26;74;1159;ok;20,3;https://ciudadesendatos.es/badalona/
+0801505;08015;Badalona;5;;51070;20481;875;10,68;84;694;ok;20,6;https://ciudadesendatos.es/badalona/
+0801506;08015;Badalona;6;;42374;16312;679,57;9,33;74;181;ok;19,2;https://ciudadesendatos.es/badalona/
+0801507;08015;Badalona;7;;37885;13824;700;9,94;69;2233;ok;22,2;https://ciudadesendatos.es/badalona/
+0801508;08015;Badalona;8;;39328;14668;683,27;9,61;68;840;ok;20,8;https://ciudadesendatos.es/badalona/
+0801509;08015;Badalona;9;;33869;11983;675;9,94;68;3358;ok;23,9;https://ciudadesendatos.es/badalona/
+0818701;08187;Sabadell;1;;52060;20947;792,58;9,3;88;3801;ok;18,3;https://ciudadesendatos.es/sabadell/
+0818702;08187;Sabadell;2;;43383;16928;733,44;8,77;82;1514;ok;20,3;https://ciudadesendatos.es/sabadell/
+0818703;08187;Sabadell;3;;36417;13839;626,57;7,72;79;1277;ok;20,6;https://ciudadesendatos.es/sabadell/
+0818704;08187;Sabadell;4;;41603;15842;692,86;8,14;87;1940;ok;20;https://ciudadesendatos.es/sabadell/
+0818705;08187;Sabadell;5;;42183;16620;700;8,86;78;1158;ok;19,9;https://ciudadesendatos.es/sabadell/
+0818706;08187;Sabadell;6;;34387;12838;614,25;8,15;75;1690;ok;21,4;https://ciudadesendatos.es/sabadell/
+0818707;08187;Sabadell;7;;33155;11942;563,19;7,09;81;190;ok;20,4;https://ciudadesendatos.es/sabadell/
+3304401;33044;Oviedo;1;;47440;22661;550;8,32;70;875;ok;13,9;https://ciudadesendatos.es/oviedo/
+3304402;33044;Oviedo;2;;48981;22213;528,27;7,62;76;721;ok;12,9;https://ciudadesendatos.es/oviedo/
+3304403;33044;Oviedo;3;;38276;17293;500;6,89;78;1100;ok;15,7;https://ciudadesendatos.es/oviedo/
+3304404;33044;Oviedo;4;;33579;14591;450;6,18;79;1151;ok;16,1;https://ciudadesendatos.es/oviedo/
+3304405;33044;Oviedo;5;;34326;15330;491,67;7,45;73;2051;ok;17,2;https://ciudadesendatos.es/oviedo/
+3304406;33044;Oviedo;6;;34324;14863;482,76;7,04;75;2656;ok;16,9;https://ciudadesendatos.es/oviedo/
+3304407;33044;Oviedo;7;;43454;20897;515,45;8,52;65;1506;ok;14,2;https://ciudadesendatos.es/oviedo/
+3304408;33044;Oviedo;8;;39678;17823;480;7,55;67;1835;ok;14,5;https://ciudadesendatos.es/oviedo/
+3304409;33044;Oviedo;9;;39961;17176;490;7,03;75;1605;ok;14,7;https://ciudadesendatos.es/oviedo/
+3304410;33044;Oviedo;10;;39441;17681;475;7,13;72;2144;ok;14,5;https://ciudadesendatos.es/oviedo/
+3304411;33044;Oviedo;11;;61937;27095;611,37;8,64;75;558;ok;11,8;https://ciudadesendatos.es/oviedo/
+3304412;33044;Oviedo;12;;48755;20826;521,92;7,42;78;1668;ok;12,8;https://ciudadesendatos.es/oviedo/
+3304413;33044;Oviedo;13;;29167;13854;300;4,03;68;43;pocos_datos;12,3;https://ciudadesendatos.es/oviedo/
+3304414;33044;Oviedo;14;;46282;18576;550,82;7,98;63;75;pocos_datos;14,3;https://ciudadesendatos.es/oviedo/
+3304415;33044;Oviedo;15;;31796;14913;318,65;4,83;73;93;pocos_datos;12;https://ciudadesendatos.es/oviedo/
+3304416;33044;Oviedo;16;;42674;17503;400;5,95;81;91;pocos_datos;11,2;https://ciudadesendatos.es/oviedo/
+3001601;30016;Cartagena;1;;45462;18322;560;6,34;90;333;ok;14,8;https://ciudadesendatos.es/cartagena/
+3001602;30016;Cartagena;2;;36773;14205;512,48;5,63;94;983;ok;16,7;https://ciudadesendatos.es/cartagena/
+3001603;30016;Cartagena;3;;46512;18653;564,21;5,59;105;1825;ok;14,6;https://ciudadesendatos.es/cartagena/
+3001604;30016;Cartagena;4;;31156;10094;458,33;5,16;85;145;ok;17,7;https://ciudadesendatos.es/cartagena/
+3001605;30016;Cartagena;5;;30907;10024;450;5,21;94;168;ok;17,5;https://ciudadesendatos.es/cartagena/
+3001606;30016;Cartagena;6;;32321;13170;425;5,88;77;662;ok;15,8;https://ciudadesendatos.es/cartagena/
+3001607;30016;Cartagena;7;;35906;11677;400;4,21;102;129;ok;13,4;https://ciudadesendatos.es/cartagena/
+3001608;30016;Cartagena;8;;36245;12863;450;5,11;91;1699;ok;14,9;https://ciudadesendatos.es/cartagena/
+3001609;30016;Cartagena;9;;34359;13811;486,21;6,52;78,5;60;pocos_datos;17;https://ciudadesendatos.es/cartagena/
+3001610;30016;Cartagena;10;;41697;14114;458,33;4,95;103;737;ok;13,2;https://ciudadesendatos.es/cartagena/
+1102001;11020;Jerez de la Frontera;1;;32650;14177;507,5;7,47;74;239;ok;18,7;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102002;11020;Jerez de la Frontera;2;;34568;14430;516,65;6,48;83;1325;ok;17,9;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102003;11020;Jerez de la Frontera;3;;26053;10721;475;6,43;76;737;ok;21,9;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102004;11020;Jerez de la Frontera;4;;52021;18798;624,83;6,89;102;964;ok;14,4;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102005;11020;Jerez de la Frontera;5;;35152;13880;500;5,85;84;252;ok;17,1;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102006;11020;Jerez de la Frontera;6;;33664;12524;511,25;6,4;84;1351;ok;18,2;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102007;11020;Jerez de la Frontera;7;;27971;10345;450;6,28;79;335;ok;19,3;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102008;11020;Jerez de la Frontera;8;;39257;13920;;;;1;no_mostrar;;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102009;11020;Jerez de la Frontera;9;;30542;11392;;;;25;no_mostrar;;https://ciudadesendatos.es/jerez-de-la-frontera/
+1102010;11020;Jerez de la Frontera;10;;27159;10218;;;;0;no_mostrar;;https://ciudadesendatos.es/jerez-de-la-frontera/
+2809201;28092;Móstoles;1;;42882;14977;704,17;9,42;76;1529;ok;19,7;https://ciudadesendatos.es/mostoles/
+2809202;28092;Móstoles;2;;43041;15969;715,54;9,06;82;2888;ok;19,9;https://ciudadesendatos.es/mostoles/
+2809203;28092;Móstoles;3;;37320;13697;683,33;9,26;70;2158;ok;22;https://ciudadesendatos.es/mostoles/
+2809204;28092;Móstoles;4;;40377;14682;710,31;9,23;79;3158;ok;21,1;https://ciudadesendatos.es/mostoles/
+3803801;38038;Santa Cruz de Tenerife;1;;58933;22782;663,34;8,31;81;1350;ok;13,5;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803802;38038;Santa Cruz de Tenerife;2;;53619;22138;690;9,32;72;1353;ok;15,4;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803803;38038;Santa Cruz de Tenerife;3;;49150;19299;653,95;8,87;75;2352;ok;16;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803804;38038;Santa Cruz de Tenerife;4;;28365;11096;450;6,55;68;689;ok;19;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803805;38038;Santa Cruz de Tenerife;5;;56607;21664;600;7,92;76;1831;ok;12,7;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803806;38038;Santa Cruz de Tenerife;6;;42680;16656;570;7,51;80;1832;ok;16;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803807;38038;Santa Cruz de Tenerife;7;;33532;13368;537,22;8,41;67;354;ok;19,2;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803808;38038;Santa Cruz de Tenerife;8;;28533;12922;;;;2;no_mostrar;;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803809;38038;Santa Cruz de Tenerife;9;;29583;11620;508,42;6,94;77;492;ok;20,6;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803810;38038;Santa Cruz de Tenerife;10;;34971;13890;541;6,41;87;480;ok;18,6;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803811;38038;Santa Cruz de Tenerife;11;;34310;12952;526,75;6,64;86;1184;ok;18,4;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3803812;38038;Santa Cruz de Tenerife;12;;36591;13189;550;6,35;101;389;ok;18;https://ciudadesendatos.es/santa-cruz-de-tenerife/
+3120101;31201;Pamplona/Iruña;1;;38109;17890;598,36;8,73;67,3;1084;ok;18,8;https://ciudadesendatos.es/pamplona-iruna/
+3120102;31201;Pamplona/Iruña;2;;59214;23965;747,95;8,58;86,3;881;ok;15,2;https://ciudadesendatos.es/pamplona-iruna/
+3120103;31201;Pamplona/Iruña;3;;50877;21283;736,07;8,24;91,85;2028;ok;17,4;https://ciudadesendatos.es/pamplona-iruna/
+3120104;31201;Pamplona/Iruña;4;;50023;20818;757,92;7,95;101,2;2098;ok;18,2;https://ciudadesendatos.es/pamplona-iruna/
+3120105;31201;Pamplona/Iruña;5;;44722;17412;648,22;7,98;81,85;1601;ok;17,4;https://ciudadesendatos.es/pamplona-iruna/
+3120106;31201;Pamplona/Iruña;6;;39844;16696;598,36;7,31;79,08;806;ok;18;https://ciudadesendatos.es/pamplona-iruna/
+3120107;31201;Pamplona/Iruña;7;;38418;15080;638,25;7,64;82,1;2618;ok;19,9;https://ciudadesendatos.es/pamplona-iruna/
+3120108;31201;Pamplona/Iruña;8;;47818;18605;648,22;7,39;88,5;559;ok;16,3;https://ciudadesendatos.es/pamplona-iruna/
+0401301;04013;Almería;1;;31092;12871;530;6,9;75;149;ok;20,5;https://ciudadesendatos.es/almeria/
+0401302;04013;Almería;2;;50891;21615;617,05;6,73;94,5;386;ok;14,5;https://ciudadesendatos.es/almeria/
+0401303;04013;Almería;3;;25555;8750;497,28;5,68;77;131;ok;23,4;https://ciudadesendatos.es/almeria/
+0401304;04013;Almería;4;;39712;16790;550;6,8;80;465;ok;16,6;https://ciudadesendatos.es/almeria/
+0401305;04013;Almería;5;;29953;11371;485;6,48;75;448;ok;19,4;https://ciudadesendatos.es/almeria/
+0401306;04013;Almería;6;;33569;12408;500;6,45;80;2217;ok;17,9;https://ciudadesendatos.es/almeria/
+0401307;04013;Almería;7;;41590;16254;551,29;6,97;85;3689;ok;15,9;https://ciudadesendatos.es/almeria/
+0401308;04013;Almería;8;;36737;13623;520;6,93;87;546;ok;17;https://ciudadesendatos.es/almeria/
+2800501;28005;Alcalá de Henares;1;;41396;16928;691,68;10;69;3420;ok;20,1;https://ciudadesendatos.es/alcala-de-henares/
+2800502;28005;Alcalá de Henares;2;;38144;13877;650;8,77;74;2892;ok;20,4;https://ciudadesendatos.es/alcala-de-henares/
+2800503;28005;Alcalá de Henares;3;;45691;16608;700;9,57;74;1826;ok;18,4;https://ciudadesendatos.es/alcala-de-henares/
+2800504;28005;Alcalá de Henares;4;;55853;19572;803,62;9,62;98;1644;ok;17,3;https://ciudadesendatos.es/alcala-de-henares/
+2800505;28005;Alcalá de Henares;5;;43384;16768;670;9,31;72;3054;ok;18,5;https://ciudadesendatos.es/alcala-de-henares/
+2806501;28065;Getafe;1;;38952;15184;671,93;9,91;66;2306;ok;20,7;https://ciudadesendatos.es/getafe/
+2806502;28065;Getafe;2;;42898;16417;710;10,71;66;2902;ok;19,9;https://ciudadesendatos.es/getafe/
+2806503;28065;Getafe;3;;49261;18324;750;9,98;80;3535;ok;18,3;https://ciudadesendatos.es/getafe/
+2806504;28065;Getafe;4;;41482;15695;700;10,32;63;3377;ok;20,2;https://ciudadesendatos.es/getafe/
+2807401;28074;Leganés;1;;37612;14608;659,75;10;65;2295;ok;21;https://ciudadesendatos.es/leganes/
+2807402;28074;Leganés;2;;33673;12853;659,7;9,84;66;1953;ok;23,5;https://ciudadesendatos.es/leganes/
+2807403;28074;Leganés;3;;45312;16342;685,21;9,52;69;1816;ok;18,1;https://ciudadesendatos.es/leganes/
+2807404;28074;Leganés;4;;35286;14347;700;10,07;69;2342;ok;23,8;https://ciudadesendatos.es/leganes/
+2807405;28074;Leganés;5;;49639;17669;800;9,23;99;1006;ok;19,3;https://ciudadesendatos.es/leganes/
+2807406;28074;Leganés;6;;34236;12258;600;9,46;62;890;ok;21;https://ciudadesendatos.es/leganes/
+2807407;28074;Leganés;7;;60676;19947;850;9,66;105;361;ok;16,8;https://ciudadesendatos.es/leganes/
+2805801;28058;Fuenlabrada;1;;36202;13017;650;8,83;74;358;ok;21,5;https://ciudadesendatos.es/fuenlabrada/
+2805802;28058;Fuenlabrada;2;;37931;13877;658,34;9,39;71;1127;ok;20,8;https://ciudadesendatos.es/fuenlabrada/
+2805803;28058;Fuenlabrada;3;;37773;13380;650;8,69;71;1029;ok;20,6;https://ciudadesendatos.es/fuenlabrada/
+2805804;28058;Fuenlabrada;4;;38634;13498;650;9,22;69;1603;ok;20,2;https://ciudadesendatos.es/fuenlabrada/
+2805805;28058;Fuenlabrada;5;;37625;13661;650;9,19;68;508;ok;20,7;https://ciudadesendatos.es/fuenlabrada/
+2805806;28058;Fuenlabrada;6;;41773;14902;681,25;8,67;78;1129;ok;19,6;https://ciudadesendatos.es/fuenlabrada/
+2805807;28058;Fuenlabrada;7;;43353;15504;726,67;9,35;82;1107;ok;20,1;https://ciudadesendatos.es/fuenlabrada/
+2805808;28058;Fuenlabrada;8;;39465;14400;700;9,15;76;983;ok;21,3;https://ciudadesendatos.es/fuenlabrada/
+2805809;28058;Fuenlabrada;9;;44544;14840;750;8,74;98;807;ok;20,2;https://ciudadesendatos.es/fuenlabrada/
+2006901;20069;Donostia/San Sebastián;1;;52620;23665;994,97;14,56;71,09;651;ok;22,7;https://ciudadesendatos.es/donostia-san-sebastian/
+2006902;20069;Donostia/San Sebastián;2;;72366;34744;1178,77;16,34;72,19;1100;ok;19,5;https://ciudadesendatos.es/donostia-san-sebastian/
+2006903;20069;Donostia/San Sebastián;3;;53456;23165;1000;14,07;72,19;3291;ok;22,4;https://ciudadesendatos.es/donostia-san-sebastian/
+2006904;20069;Donostia/San Sebastián;4;;50128;22516;907,06;14,06;67,58;1661;ok;21,7;https://ciudadesendatos.es/donostia-san-sebastian/
+2006905;20069;Donostia/San Sebastián;5;;56158;25146;1000,37;15,24;69,22;1292;ok;21,4;https://ciudadesendatos.es/donostia-san-sebastian/
+2006906;20069;Donostia/San Sebastián;6;;67428;27514;1096,41;14,77;74,38;2560;ok;19,5;https://ciudadesendatos.es/donostia-san-sebastian/
+2006907;20069;Donostia/San Sebastián;7;;42443;18078;802,19;11,49;70;2172;ok;22,7;https://ciudadesendatos.es/donostia-san-sebastian/
+1204001;12040;Castelló de la Plana/Castellón de la Plana;1;;40680;17127;497,79;4,83;100;369;ok;14,7;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+1204002;12040;Castelló de la Plana/Castellón de la Plana;2;;37177;15428;480;5,39;90;1016;ok;15,5;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+1204003;12040;Castelló de la Plana/Castellón de la Plana;3;;40235;16868;500;5,43;94;1236;ok;14,9;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+1204004;12040;Castelló de la Plana/Castellón de la Plana;4;;41654;16810;500;5,28;99;2268;ok;14,4;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+1204005;12040;Castelló de la Plana/Castellón de la Plana;5;;35431;14189;479,52;5,24;91;1504;ok;16,2;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+1204006;12040;Castelló de la Plana/Castellón de la Plana;6;;34436;13352;500;5,77;89;1925;ok;17,4;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+1204007;12040;Castelló de la Plana/Castellón de la Plana;7;;43592;17427;500;5,36;97;1415;ok;13,8;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+1204008;12040;Castelló de la Plana/Castellón de la Plana;8;;32617;12453;500;5,87;95;1232;ok;18,4;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+1204009;12040;Castelló de la Plana/Castellón de la Plana;9;;36840;14772;450;5,26;89,5;714;ok;14,7;https://ciudadesendatos.es/castello-de-la-plana-castellon-de-la-plana/
+0905901;09059;Burgos;1;;38078;19275;501,25;8,22;61;289;ok;15,8;https://ciudadesendatos.es/burgos/
+0905902;09059;Burgos;2;;49258;22868;567,35;8,01;75;479;ok;13,8;https://ciudadesendatos.es/burgos/
+0905903;09059;Burgos;3;;39869;16786;515;7,03;74;1033;ok;15,5;https://ciudadesendatos.es/burgos/
+0905904;09059;Burgos;4;;31895;15049;485,68;7,93;64;398;ok;18,3;https://ciudadesendatos.es/burgos/
+0905905;09059;Burgos;5;;44348;19142;554,17;7,1;82;3131;ok;15;https://ciudadesendatos.es/burgos/
+0905906;09059;Burgos;6;;40285;17814;537,08;6,78;80;954;ok;16;https://ciudadesendatos.es/burgos/
+0905907;09059;Burgos;7;;40235;17725;500,08;7,1;74;715;ok;14,9;https://ciudadesendatos.es/burgos/
+0905908;09059;Burgos;8;;44156;18224;525;7,29;77;1538;ok;14,3;https://ciudadesendatos.es/burgos/
+0905909;09059;Burgos;9;;36036;15398;500;6,79;74;2432;ok;16,7;https://ciudadesendatos.es/burgos/
+2800701;28007;Alcorcón;1;;44940;15843;712,9;10,51;71;2206;ok;19;https://ciudadesendatos.es/alcorcon/
+2800702;28007;Alcorcón;2;;48162;18377;800;10,13;79;2304;ok;19,9;https://ciudadesendatos.es/alcorcon/
+2800703;28007;Alcorcón;3;;37693;15110;712,5;10,29;71;1903;ok;22,7;https://ciudadesendatos.es/alcorcon/
+2800704;28007;Alcorcón;4;;43916;16220;721;9,98;71;2910;ok;19,7;https://ciudadesendatos.es/alcorcon/
+0200301;02003;Albacete;1;;42644;17432;557,04;6,27;93;1491;ok;15,7;https://ciudadesendatos.es/albacete/
+0200302;02003;Albacete;2;;37824;14675;520;5,72;94;1895;ok;16,5;https://ciudadesendatos.es/albacete/
+0200303;02003;Albacete;3;;35318;13946;500;5,73;91;1163;ok;17;https://ciudadesendatos.es/albacete/
+0200304;02003;Albacete;4;;36171;13865;500;5,81;92;1055;ok;16,6;https://ciudadesendatos.es/albacete/
+0200305;02003;Albacete;5;;35790;14297;497,92;5,62;88;1129;ok;16,7;https://ciudadesendatos.es/albacete/
+0200306;02003;Albacete;6;;51172;20515;600;6,43;97;1250;ok;14,1;https://ciudadesendatos.es/albacete/
+0200307;02003;Albacete;7;;39857;14939;550;6,31;91;1668;ok;16,6;https://ciudadesendatos.es/albacete/
+0200308;02003;Albacete;8;;38410;14500;;;;4;no_mostrar;;https://ciudadesendatos.es/albacete/
+3907501;39075;Santander;1;;39709;17550;587,5;8,34;72;1044;ok;17,8;https://ciudadesendatos.es/santander/
+3907502;39075;Santander;2;;40070;17066;585;7,86;74;1835;ok;17,5;https://ciudadesendatos.es/santander/
+3907503;39075;Santander;3;;37891;16695;550,04;8,58;66;1337;ok;17,4;https://ciudadesendatos.es/santander/
+3907504;39075;Santander;4;;58426;25133;700;9,4;76,5;1380;ok;14,4;https://ciudadesendatos.es/santander/
+3907505;39075;Santander;5;;39071;16465;579,88;7,77;75;1402;ok;17,8;https://ciudadesendatos.es/santander/
+3907506;39075;Santander;6;;35704;15518;554,76;8;71;1236;ok;18,6;https://ciudadesendatos.es/santander/
+3907507;39075;Santander;7;;36549;16125;575;8,47;68;2207;ok;18,9;https://ciudadesendatos.es/santander/
+3907508;39075;Santander;8;;43156;17166;600;8,14;79;2262;ok;16,7;https://ciudadesendatos.es/santander/
+3802301;38023;San Cristóbal de La Laguna;1;;44943;17850;600;8,21;79;3659;ok;16;https://ciudadesendatos.es/san-cristobal-de-la-laguna/
+3802302;38023;San Cristóbal de La Laguna;2;;34919;13322;507,99;6,86;81;2630;ok;17,5;https://ciudadesendatos.es/san-cristobal-de-la-laguna/
+3802303;38023;San Cristóbal de La Laguna;3;;34513;12930;460,5;6,33;78;2278;ok;16;https://ciudadesendatos.es/san-cristobal-de-la-laguna/
+3802304;38023;San Cristóbal de La Laguna;4;;46909;16207;522,25;6,63;86;178;ok;13,4;https://ciudadesendatos.es/san-cristobal-de-la-laguna/
+3802305;38023;San Cristóbal de La Laguna;5;;35236;13622;500;7,84;67;772;ok;17;https://ciudadesendatos.es/san-cristobal-de-la-laguna/
+3802306;38023;San Cristóbal de La Laguna;6;;47111;16076;500;6,04;96,5;54;pocos_datos;12,7;https://ciudadesendatos.es/san-cristobal-de-la-laguna/
+2906901;29069;Marbella;1;;39602;13991;750;9,38;83;2940;ok;22,7;https://ciudadesendatos.es/marbella/
+2906902;29069;Marbella;2;;37954;12735;770;8,62;98;1491;ok;24,3;https://ciudadesendatos.es/marbella/
+2906903;29069;Marbella;3;;40303;15210;969,5;11,71;93;1146;ok;28,9;https://ciudadesendatos.es/marbella/
+2906904;29069;Marbella;4;;41033;15442;900;10,23;102;797;ok;26,3;https://ciudadesendatos.es/marbella/
+2608901;26089;Logroño;1;;37290;17542;480;6,7;74;508;ok;15,4;https://ciudadesendatos.es/logrono/
+2608902;26089;Logroño;2;;42210;16878;521,12;6,63;82;2896;ok;14,8;https://ciudadesendatos.es/logrono/
+2608903;26089;Logroño;3;;42121;19211;548,27;6,49;85;2050;ok;15,6;https://ciudadesendatos.es/logrono/
+2608904;26089;Logroño;4;;40024;17011;515,93;6,38;87;3592;ok;15,5;https://ciudadesendatos.es/logrono/
+2608905;26089;Logroño;5;;37079;15617;481,67;5,77;86;1000;ok;15,6;https://ciudadesendatos.es/logrono/
+2608906;26089;Logroño;6;;36337;16124;492,5;7,08;69;296;ok;16,3;https://ciudadesendatos.es/logrono/
+0601501;06015;Badajoz;1;;38843;16928;480;6,27;83;814;ok;14,8;https://ciudadesendatos.es/badajoz/
+0601502;06015;Badajoz;2;;31024;12788;462,51;6,1;85;517;ok;17,9;https://ciudadesendatos.es/badajoz/
+0601503;06015;Badajoz;3;;29398;11906;425,53;5,9;73;710;ok;17,4;https://ciudadesendatos.es/badajoz/
+0601504;06015;Badajoz;4;;34917;14186;490,83;5,81;86;1311;ok;16,9;https://ciudadesendatos.es/badajoz/
+0601505;06015;Badajoz;5;;44302;19116;542,56;5,24;104;775;ok;14,7;https://ciudadesendatos.es/badajoz/
+0601506;06015;Badajoz;6;;21281;7779;;;;26;no_mostrar;;https://ciudadesendatos.es/badajoz/
+0601507;06015;Badajoz;7;;35847;14321;493;6,25;87;1455;ok;16,5;https://ciudadesendatos.es/badajoz/
+0601508;06015;Badajoz;8;;32568;12384;438,7;4,79;103;194;ok;16,2;https://ciudadesendatos.es/badajoz/
+0601509;06015;Badajoz;9;;43442;17820;525;5,81;98;1398;ok;14,5;https://ciudadesendatos.es/badajoz/
+0601510;06015;Badajoz;10;;48485;17967;509,93;6,22;86;984;ok;12,6;https://ciudadesendatos.es/badajoz/
+3727401;37274;Salamanca;1;;49679;24360;608,99;7,81;85;1640;ok;14,7;https://ciudadesendatos.es/salamanca/
+3727402;37274;Salamanca;2;;37408;17289;534,78;6;92;1982;ok;17,2;https://ciudadesendatos.es/salamanca/
+3727403;37274;Salamanca;3;;32294;14059;475;6,14;81;1696;ok;17,7;https://ciudadesendatos.es/salamanca/
+3727404;37274;Salamanca;4;;31838;14855;504,21;6,67;81;3650;ok;19;https://ciudadesendatos.es/salamanca/
+3727405;37274;Salamanca;5;;33199;15338;500;6,11;83;2302;ok;18,1;https://ciudadesendatos.es/salamanca/
+3727406;37274;Salamanca;6;;35076;16104;516,32;6,04;89;2528;ok;17,7;https://ciudadesendatos.es/salamanca/
+2512001;25120;Lleida;1;;38806;14809;500;6,47;77;2045;ok;15,5;https://ciudadesendatos.es/lleida/
+2512002;25120;Lleida;2;;43677;17307;580;7,1;83;1525;ok;15,9;https://ciudadesendatos.es/lleida/
+2512003;25120;Lleida;3;;40344;16041;530;7,11;82;998;ok;15,8;https://ciudadesendatos.es/lleida/
+2512004;25120;Lleida;4;;33301;12871;500;6,61;79;1941;ok;18;https://ciudadesendatos.es/lleida/
+2512005;25120;Lleida;5;;48485;20024;569,33;6,7;88;1302;ok;14,1;https://ciudadesendatos.es/lleida/
+2512006;25120;Lleida;6;;39017;14858;500;6,25;84;2400;ok;15,4;https://ciudadesendatos.es/lleida/
+2512007;25120;Lleida;7;;39117;14496;490;6,14;82;746;ok;15;https://ciudadesendatos.es/lleida/
+2512008;25120;Lleida;8;;66377;23973;955,58;8,12;124,5;38;pocos_datos;17,3;https://ciudadesendatos.es/lleida/
+2512009;25120;Lleida;9;;53206;20399;490,66;7,48;63;52;pocos_datos;11,1;https://ciudadesendatos.es/lleida/
+2104101;21041;Huelva;1;;46521;19503;550;7,29;77;1285;ok;14,2;https://ciudadesendatos.es/huelva/
+2104102;21041;Huelva;2;;33467;12996;500;6,82;78;550;ok;17,9;https://ciudadesendatos.es/huelva/
+2104103;21041;Huelva;3;;41190;16709;550;7,31;79;700;ok;16;https://ciudadesendatos.es/huelva/
+2104104;21041;Huelva;4;;38972;16097;510;6,96;75;702;ok;15,7;https://ciudadesendatos.es/huelva/
+2104105;21041;Huelva;5;;31962;12778;480;6,25;77;688;ok;18;https://ciudadesendatos.es/huelva/
+2104106;21041;Huelva;6;;30394;11840;500;6,09;82;234;ok;19,7;https://ciudadesendatos.es/huelva/
+2104107;21041;Huelva;7;;32428;12336;501,64;6,75;79;719;ok;18,6;https://ciudadesendatos.es/huelva/
+2104108;21041;Huelva;8;;27307;10525;443,64;5,61;78;297;ok;19,5;https://ciudadesendatos.es/huelva/
+2814801;28148;Torrejón de Ardoz;1;;43063;15735;719,95;9,19;83;2103;ok;20,1;https://ciudadesendatos.es/torrejon-de-ardoz/
+2814802;28148;Torrejón de Ardoz;2;;47053;16013;750;9,29;95;2450;ok;19,1;https://ciudadesendatos.es/torrejon-de-ardoz/
+2814803;28148;Torrejón de Ardoz;3;;45799;15438;675;9,07;73;850;ok;17,7;https://ciudadesendatos.es/torrejon-de-ardoz/
+2814804;28148;Torrejón de Ardoz;4;;38766;13425;671,34;9,23;74;2064;ok;20,8;https://ciudadesendatos.es/torrejon-de-ardoz/
+4103801;41038;Dos Hermanas;1;;31887;11329;503,32;6,76;77;187;ok;18,9;https://ciudadesendatos.es/dos-hermanas/
+4103802;41038;Dos Hermanas;2;;33509;12888;512,65;7,35;75;570;ok;18,4;https://ciudadesendatos.es/dos-hermanas/
+4103803;41038;Dos Hermanas;3;;36493;13804;500;7,68;65,5;722;ok;16,4;https://ciudadesendatos.es/dos-hermanas/
+4103804;41038;Dos Hermanas;4;;38447;13561;550;6,99;83;811;ok;17,2;https://ciudadesendatos.es/dos-hermanas/
+4103805;41038;Dos Hermanas;5;;47026;16134;700;7,78;102;971;ok;17,9;https://ciudadesendatos.es/dos-hermanas/
+4314801;43148;Tarragona;1;;29854;13654;510;7,84;72;160;ok;20,5;https://ciudadesendatos.es/tarragona/
+4314802;43148;Tarragona;2;;31852;15749;536,65;8,76;61;139;ok;20,2;https://ciudadesendatos.es/tarragona/
+4314803;43148;Tarragona;3;;69361;27167;581;8,72;70;313;ok;10,1;https://ciudadesendatos.es/tarragona/
+4314804;43148;Tarragona;4;;46470;19583;611,8;7,61;83;1873;ok;15,8;https://ciudadesendatos.es/tarragona/
+4314805;43148;Tarragona;5;;38960;16592;570,96;7,5;77;1238;ok;17,6;https://ciudadesendatos.es/tarragona/
+4314806;43148;Tarragona;6;;41002;16537;600;7,73;80;2214;ok;17,6;https://ciudadesendatos.es/tarragona/
+4314807;43148;Tarragona;7;;46085;18168;600;7,8;75;2838;ok;15,6;https://ciudadesendatos.es/tarragona/
+4314808;43148;Tarragona;8;;31716;11434;450;5,65;78;766;ok;17;https://ciudadesendatos.es/tarragona/
+4314809;43148;Tarragona;9;;30975;10859;450;6,06;71;446;ok;17,4;https://ciudadesendatos.es/tarragona/
+0812101;08121;Mataró;1;;50089;21223;750;9,88;79;1108;ok;18;https://ciudadesendatos.es/mataro/
+0812102;08121;Mataró;2;;41886;16695;683,4;9,68;69;1774;ok;19,6;https://ciudadesendatos.es/mataro/
+0812103;08121;Mataró;3;;40163;14001;600;7,75;77;1207;ok;17,9;https://ciudadesendatos.es/mataro/
+0812104;08121;Mataró;4;;41241;15569;715;9,51;79;916;ok;20,8;https://ciudadesendatos.es/mataro/
+0812105;08121;Mataró;5;;34014;11842;598,78;8,35;71;1644;ok;21,1;https://ciudadesendatos.es/mataro/
+0812106;08121;Mataró;6;;40701;16577;701,44;9,09;79;1734;ok;20,7;https://ciudadesendatos.es/mataro/
+1100401;11004;Algeciras;1;;36440;14696;525;7,2;78;1485;ok;17,3;https://ciudadesendatos.es/algeciras/
+1100402;11004;Algeciras;2;;38376;13565;500;6,75;81;420;ok;15,6;https://ciudadesendatos.es/algeciras/
+1100403;11004;Algeciras;3;;28738;10439;456,3;6,31;77;270;ok;19,1;https://ciudadesendatos.es/algeciras/
+1100404;11004;Algeciras;4;;35604;12963;500;6,35;85;681;ok;16,9;https://ciudadesendatos.es/algeciras/
+2408901;24089;León;1;;49173;23610;580;6,96;86;507;ok;14,2;https://ciudadesendatos.es/leon/
+2408902;24089;León;2;;50755;23915;551,27;6,68;86;983;ok;13;https://ciudadesendatos.es/leon/
+2408903;24089;León;3;;37132;17018;480,1;5,66;90;2003;ok;15,5;https://ciudadesendatos.es/leon/
+2408904;24089;León;4;;38243;17397;500,83;5,83;92;1894;ok;15,7;https://ciudadesendatos.es/leon/
+2408905;24089;León;5;;36248;17173;473,06;5,31;89;1039;ok;15,7;https://ciudadesendatos.es/leon/
+2408906;24089;León;6;;40386;18706;493,83;5,49;90;1279;ok;14,7;https://ciudadesendatos.es/leon/
+2408907;24089;León;7;;33572;14999;450;5,06;93;1436;ok;16,1;https://ciudadesendatos.es/leon/
+2408908;24089;León;8;;30660;13515;400;4,65;92,5;108;ok;15,7;https://ciudadesendatos.es/leon/
+2408909;24089;León;9;;27656;11960;376,79;4,55;84;126;ok;16,3;https://ciudadesendatos.es/leon/
+2408910;24089;León;10;;34727;16223;450;5,59;82;808;ok;15,5;https://ciudadesendatos.es/leon/
+0824501;08245;Santa Coloma de Gramenet;1;;39030;14641;675;10;67;1457;ok;20,8;https://ciudadesendatos.es/santa-coloma-de-gramenet/
+0824502;08245;Santa Coloma de Gramenet;2;;36597;13315;650;10,28;63;976;ok;21,3;https://ciudadesendatos.es/santa-coloma-de-gramenet/
+0824503;08245;Santa Coloma de Gramenet;3;;38078;14422;650;9,29;70;775;ok;20,5;https://ciudadesendatos.es/santa-coloma-de-gramenet/
+0824504;08245;Santa Coloma de Gramenet;4;;37928;14746;696,83;10,12;68;1524;ok;22;https://ciudadesendatos.es/santa-coloma-de-gramenet/
+0824505;08245;Santa Coloma de Gramenet;5;;33419;11293;612;9,72;62;1332;ok;22;https://ciudadesendatos.es/santa-coloma-de-gramenet/
+0824506;08245;Santa Coloma de Gramenet;6;;32436;10012;618,79;9,94;62;1062;ok;22,9;https://ciudadesendatos.es/santa-coloma-de-gramenet/
+2305001;23050;Jaén;1;;35172;14292;409,75;5,38;78;286;ok;14;https://ciudadesendatos.es/jaen/
+2305002;23050;Jaén;2;;40483;17175;477,98;5,62;89;448;ok;14,2;https://ciudadesendatos.es/jaen/
+2305003;23050;Jaén;3;;36772;14963;500;5,76;88;763;ok;16,3;https://ciudadesendatos.es/jaen/
+2305004;23050;Jaén;4;;47325;18012;550;6,25;95;1365;ok;13,9;https://ciudadesendatos.es/jaen/
+2305005;23050;Jaén;5;;39178;15674;473,32;6;80;1266;ok;14,5;https://ciudadesendatos.es/jaen/
+2305006;23050;Jaén;6;;30105;11744;449,59;5,56;80,5;206;ok;17,9;https://ciudadesendatos.es/jaen/
+2305007;23050;Jaén;7;;32957;13722;449,26;5,56;80;264;ok;16,4;https://ciudadesendatos.es/jaen/
+2305008;23050;Jaén;8;;35710;15565;482,92;5,79;86;279;ok;16,2;https://ciudadesendatos.es/jaen/
+2305009;23050;Jaén;9;;32000;12212;368,67;5,32;74;116;ok;13,8;https://ciudadesendatos.es/jaen/
+4312301;43123;Reus;1;;37582;17207;515;7,54;70;561;ok;16,4;https://ciudadesendatos.es/reus/
+4312302;43123;Reus;2;;37288;14920;519,45;6,38;84;1639;ok;16,7;https://ciudadesendatos.es/reus/
+4312303;43123;Reus;3;;33889;12774;481,42;6,32;77;1096;ok;17;https://ciudadesendatos.es/reus/
+4312304;43123;Reus;4;;33740;13128;497,51;6,65;76;697;ok;17,7;https://ciudadesendatos.es/reus/
+4312305;43123;Reus;5;;34278;12641;480;5,95;79;715;ok;16,8;https://ciudadesendatos.es/reus/
+4312306;43123;Reus;6;;45872;18031;550;6,4;86;1264;ok;14,4;https://ciudadesendatos.es/reus/
+4312307;43123;Reus;7;;37140;13251;553,07;6,38;93;223;ok;17,9;https://ciudadesendatos.es/reus/
+4312308;43123;Reus;8;;46535;16714;546,01;6,51;84;279;ok;14,1;https://ciudadesendatos.es/reus/
+4312309;43123;Reus;9;;58335;20718;533,01;7,13;79;39;pocos_datos;11;https://ciudadesendatos.es/reus/
+4312310;43123;Reus;10;;47645;17030;650;7,25;89;94;pocos_datos;16,4;https://ciudadesendatos.es/reus/
+1101201;11012;Cádiz;1;;37707;16932;601,64;8,52;71;321;ok;19,1;https://ciudadesendatos.es/cadiz/
+1101202;11012;Cádiz;2;;36733;16458;600;8,79;70;378;ok;19,6;https://ciudadesendatos.es/cadiz/
+1101203;11012;Cádiz;3;;34086;14940;553,75;8,19;73;315;ok;19,5;https://ciudadesendatos.es/cadiz/
+1101204;11012;Cádiz;4;;30673;13609;600;8,58;71,5;144;ok;23,5;https://ciudadesendatos.es/cadiz/
+1101205;11012;Cádiz;5;;30332;13187;530,7;8,35;67;236;ok;21;https://ciudadesendatos.es/cadiz/
+1101206;11012;Cádiz;6;;30173;13468;550;8,22;69;207;ok;21,9;https://ciudadesendatos.es/cadiz/
+1101207;11012;Cádiz;7;;26743;11948;575;8,05;62;135;ok;25,8;https://ciudadesendatos.es/cadiz/
+1101208;11012;Cádiz;8;;45277;17881;707,17;8,93;81;894;ok;18,7;https://ciudadesendatos.es/cadiz/
+1101209;11012;Cádiz;9;;40441;16443;678,18;9,49;72;931;ok;20,1;https://ciudadesendatos.es/cadiz/
+1101210;11012;Cádiz;10;;40476;17026;665,68;9,31;72;1505;ok;19,7;https://ciudadesendatos.es/cadiz/
+0407901;04079;Roquetas de Mar;1;;32055;10247;425,94;5,31;84;1388;ok;15,9;https://ciudadesendatos.es/roquetas-de-mar/
+0407902;04079;Roquetas de Mar;2;;34701;13513;450;6,38;74;3674;ok;15,6;https://ciudadesendatos.es/roquetas-de-mar/
+1707901;17079;Girona;1;;37759;14034;641,25;9,71;68;741;ok;20,4;https://ciudadesendatos.es/girona/
+1707902;17079;Girona;2;;54645;21483;731,81;9,63;78;4564;ok;16,1;https://ciudadesendatos.es/girona/
+1707903;17079;Girona;3;;42832;15348;650;8,43;78;4055;ok;18,2;https://ciudadesendatos.es/girona/
+1707904;17079;Girona;4;;41770;18577;665,37;11,02;63;265;ok;19,1;https://ciudadesendatos.es/girona/
+1707905;17079;Girona;5;;49898;18646;631,67;9,13;72;376;ok;15,2;https://ciudadesendatos.es/girona/
+1707906;17079;Girona;6;;43506;16719;661,58;8,33;80;383;ok;18,2;https://ciudadesendatos.es/girona/
+3205401;32054;Ourense;1;;46239;20792;482,92;6,12;86;1893;ok;12,5;https://ciudadesendatos.es/ourense/
+3205402;32054;Ourense;2;;33946;15134;415,83;5,26;86;1591;ok;14,7;https://ciudadesendatos.es/ourense/
+3205403;32054;Ourense;3;;35255;15378;400;4,83;90;2357;ok;13,6;https://ciudadesendatos.es/ourense/
+3205404;32054;Ourense;4;;32362;14665;400;4,94;85;1919;ok;14,8;https://ciudadesendatos.es/ourense/
+3205405;32054;Ourense;5;;32747;14366;382,17;4,52;91;1847;ok;14;https://ciudadesendatos.es/ourense/
+3502601;35026;Telde;1;;44059;16993;524,83;5,72;101;130;ok;14,3;https://ciudadesendatos.es/telde/
+3502602;35026;Telde;2;;36569;14642;507,78;6,89;78;1044;ok;16,7;https://ciudadesendatos.es/telde/
+3502603;35026;Telde;3;;32510;12080;464,58;6,35;80;585;ok;17,1;https://ciudadesendatos.es/telde/
+3502604;35026;Telde;4;;35778;13056;477,5;7,29;76,5;44;pocos_datos;16;https://ciudadesendatos.es/telde/
+3502605;35026;Telde;5;;41933;16507;560;8,04;73;790;ok;16;https://ciudadesendatos.es/telde/
+3502606;35026;Telde;6;;38414;14915;535;7,29;77;1345;ok;16,7;https://ciudadesendatos.es/telde/
+4801301;48013;Barakaldo;1;;41232;17949;745,92;11,07;67;335;ok;21,7;https://ciudadesendatos.es/barakaldo/
+4801302;48013;Barakaldo;2;;41654;17083;726,94;10,2;71,38;538;ok;20,9;https://ciudadesendatos.es/barakaldo/
+4801303;48013;Barakaldo;3;;38478;16372;701,48;10,52;67,71;270;ok;21,9;https://ciudadesendatos.es/barakaldo/
+4801304;48013;Barakaldo;4;;40542;17354;701,92;10,57;65,22;444;ok;20,8;https://ciudadesendatos.es/barakaldo/
+4801305;48013;Barakaldo;5;;44413;19124;735,42;10,59;69,36;374;ok;19,9;https://ciudadesendatos.es/barakaldo/
+4801306;48013;Barakaldo;6;;39434;17165;699,25;10,69;64,99;354;ok;21,3;https://ciudadesendatos.es/barakaldo/
+4801307;48013;Barakaldo;7;;43516;17356;700;8,97;77,73;169;ok;19,3;https://ciudadesendatos.es/barakaldo/
+4801308;48013;Barakaldo;8;;36958;15808;662,94;9,74;69,23;271;ok;21,5;https://ciudadesendatos.es/barakaldo/
+4801309;48013;Barakaldo;9;;40261;17321;707,75;11,25;64,85;504;ok;21,1;https://ciudadesendatos.es/barakaldo/
+0313301;03133;Torrevieja;1;;27935;11067;437,5;6,15;68;953;ok;18,8;https://ciudadesendatos.es/torrevieja/
+0313302;03133;Torrevieja;2;;26168;10477;440;6,89;61;789;ok;20,2;https://ciudadesendatos.es/torrevieja/
+0313303;03133;Torrevieja;3;;23881;9875;426,75;6,72;63;2071;ok;21,4;https://ciudadesendatos.es/torrevieja/
+2702801;27028;Lugo;1;;45608;21137;460,5;5,41;91;279;ok;12,1;https://ciudadesendatos.es/lugo/
+2702802;27028;Lugo;2;;42442;18168;446,67;5,49;91;3163;ok;12,6;https://ciudadesendatos.es/lugo/
+2702803;27028;Lugo;3;;35470;15459;400;4,68;93,5;870;ok;13,5;https://ciudadesendatos.es/lugo/
+2702804;27028;Lugo;4;;33029;14109;390;4,35;95;1437;ok;14,2;https://ciudadesendatos.es/lugo/
+2702805;27028;Lugo;5;;34414;14633;383,81;4,18;103,5;1616;ok;13,4;https://ciudadesendatos.es/lugo/
+2702806;27028;Lugo;6;;32947;16614;;;;0;no_mostrar;;https://ciudadesendatos.es/lugo/
+2702807;27028;Lugo;7;;34638;15836;;;;0;no_mostrar;;https://ciudadesendatos.es/lugo/
+2702808;27028;Lugo;8;;32176;15739;;;;0;no_mostrar;;https://ciudadesendatos.es/lugo/
+2702809;27028;Lugo;9;;32385;15972;;;;0;no_mostrar;;https://ciudadesendatos.es/lugo/
+1507801;15078;Santiago de Compostela;1;;50153;20392;484,52;7,23;68;499;ok;11,6;https://ciudadesendatos.es/santiago-de-compostela/
+1507802;15078;Santiago de Compostela;2;;38013;15801;420;6,14;79;1183;ok;13,3;https://ciudadesendatos.es/santiago-de-compostela/
+1507803;15078;Santiago de Compostela;3;;41378;17268;440,25;5,93;84;987;ok;12,8;https://ciudadesendatos.es/santiago-de-compostela/
+1507804;15078;Santiago de Compostela;4;;40944;17347;475;6,63;82;3147;ok;13,9;https://ciudadesendatos.es/santiago-de-compostela/
+1507805;15078;Santiago de Compostela;5;;49086;21159;550;8,12;77;4391;ok;13,4;https://ciudadesendatos.es/santiago-de-compostela/
+1507806;15078;Santiago de Compostela;6;;34997;15437;;;;6;no_mostrar;;https://ciudadesendatos.es/santiago-de-compostela/
+3002401;30024;Lorca;1;;37598;12211;450;4,82;102;3125;ok;14,4;https://ciudadesendatos.es/lorca/
+3002402;30024;Lorca;2;;36823;12322;375;4,76;97,5;74;pocos_datos;12,2;https://ciudadesendatos.es/lorca/
+1003701;10037;Cáceres;1;;35523;14023;450;5,15;94;1114;ok;15,2;https://ciudadesendatos.es/caceres/
+1003702;10037;Cáceres;2;;45409;19701;480;5,77;87;1141;ok;12,7;https://ciudadesendatos.es/caceres/
+1003703;10037;Cáceres;3;;43627;20380;496,63;5,48;92;773;ok;13,7;https://ciudadesendatos.es/caceres/
+1003704;10037;Cáceres;4;;39653;16887;500;5,3;95;2264;ok;15,1;https://ciudadesendatos.es/caceres/
+1003705;10037;Cáceres;5;;32343;14691;450;5,56;84;515;ok;16,7;https://ciudadesendatos.es/caceres/
+1003706;10037;Cáceres;6;;27403;10957;378;4,91;96;101;ok;16,6;https://ciudadesendatos.es/caceres/
+1003707;10037;Cáceres;7;;34392;13384;;;;0;no_mostrar;;https://ciudadesendatos.es/caceres/
+0820501;08205;Sant Cugat del Vallès;1;;67981;23784;1059,66;13,49;82;3183;ok;18,7;https://ciudadesendatos.es/sant-cugat-del-valles/
+0820502;08205;Sant Cugat del Vallès;2;;87612;30107;1081,69;13,22;89;1380;ok;14,8;https://ciudadesendatos.es/sant-cugat-del-valles/
+0820503;08205;Sant Cugat del Vallès;3;;97940;29556;900;11,61;79,5;30;pocos_datos;11;https://ciudadesendatos.es/sant-cugat-del-valles/
+0820504;08205;Sant Cugat del Vallès;4;;67374;22191;847,22;10,48;79;31;pocos_datos;15,1;https://ciudadesendatos.es/sant-cugat-del-valles/
+0820505;08205;Sant Cugat del Vallès;5;;92237;28444;1390,5;14,93;96;483;ok;18,1;https://ciudadesendatos.es/sant-cugat-del-valles/
+0820506;08205;Sant Cugat del Vallès;6;;51889;17561;;;;2;no_mostrar;;https://ciudadesendatos.es/sant-cugat-del-valles/
+1103101;11031;San Fernando;1;;33919;13135;473,93;6,73;71;750;ok;16,8;https://ciudadesendatos.es/san-fernando/
+1103102;11031;San Fernando;2;;38680;15390;440;6,59;75;33;pocos_datos;13,7;https://ciudadesendatos.es/san-fernando/
+1103103;11031;San Fernando;3;;36154;14404;489,01;6,47;82;208;ok;16,2;https://ciudadesendatos.es/san-fernando/
+1103104;11031;San Fernando;4;;36947;14584;505,41;7,25;73;296;ok;16,4;https://ciudadesendatos.es/san-fernando/
+1103105;11031;San Fernando;5;;40059;15504;529,58;6,7;80;412;ok;15,9;https://ciudadesendatos.es/san-fernando/
+1103106;11031;San Fernando;6;;34988;13048;500;6,7;79;1266;ok;17,1;https://ciudadesendatos.es/san-fernando/
+0807301;08073;Cornellà de Llobregat;1;;45336;17473;765;10,99;71;1252;ok;20,2;https://ciudadesendatos.es/cornella-de-llobregat/
+0807302;08073;Cornellà de Llobregat;2;;52517;19019;801;11,55;77;222;ok;18,3;https://ciudadesendatos.es/cornella-de-llobregat/
+0807303;08073;Cornellà de Llobregat;3;;47213;17940;802,76;11,14;75;616;ok;20,4;https://ciudadesendatos.es/cornella-de-llobregat/
+0807304;08073;Cornellà de Llobregat;4;;39568;15374;750;10,71;70;1503;ok;22,7;https://ciudadesendatos.es/cornella-de-llobregat/
+0807305;08073;Cornellà de Llobregat;5;;31867;11698;654,32;11,94;53;1166;ok;24,6;https://ciudadesendatos.es/cornella-de-llobregat/
+0807306;08073;Cornellà de Llobregat;6;;33183;12424;650;11,9;53;1402;ok;23,5;https://ciudadesendatos.es/cornella-de-llobregat/
+1913001;19130;Guadalajara;1;;36969;14393;570,31;7,1;84;1652;ok;18,5;https://ciudadesendatos.es/guadalajara/
+1913002;19130;Guadalajara;2;;43760;16701;600;7,84;88;2081;ok;16,5;https://ciudadesendatos.es/guadalajara/
+1913003;19130;Guadalajara;3;;45719;17076;600;7,14;88;1333;ok;15,7;https://ciudadesendatos.es/guadalajara/
+1913004;19130;Guadalajara;4;;43242;17245;600;6,58;89;986;ok;16,7;https://ciudadesendatos.es/guadalajara/
+1913005;19130;Guadalajara;5;;40838;14781;525;7;73,5;354;ok;15,4;https://ciudadesendatos.es/guadalajara/
+1101501;11015;Chiclana de la Frontera;1;;34938;12836;470,6;6,99;69;234;ok;16,2;https://ciudadesendatos.es/chiclana-de-la-frontera/
+1101502;11015;Chiclana de la Frontera;2;;35634;13104;464,17;6,34;73;160;ok;15,6;https://ciudadesendatos.es/chiclana-de-la-frontera/
+1101503;11015;Chiclana de la Frontera;3;;29321;11119;450;6,34;74;211;ok;18,4;https://ciudadesendatos.es/chiclana-de-la-frontera/
+1101504;11015;Chiclana de la Frontera;4;;29711;10823;463;6,42;77;381;ok;18,7;https://ciudadesendatos.es/chiclana-de-la-frontera/
+1101505;11015;Chiclana de la Frontera;5;;35865;13848;500;9,78;56;93;pocos_datos;16,7;https://ciudadesendatos.es/chiclana-de-la-frontera/
+4624401;46244;Torrent;1;;30616;10821;487,01;5,57;86;992;ok;19,1;https://ciudadesendatos.es/torrent/
+4624402;46244;Torrent;2;;33196;12380;500;6,23;81;497;ok;18,1;https://ciudadesendatos.es/torrent/
+4624403;46244;Torrent;3;;35844;13397;575;6,41;95;2453;ok;19,3;https://ciudadesendatos.es/torrent/
+4624404;46244;Torrent;4;;54120;18994;643;7,62;95;301;ok;14,3;https://ciudadesendatos.es/torrent/
+1102701;11027;El Puerto de Santa María;1;;30352;12080;500;6,88;74;1740;ok;19,8;https://ciudadesendatos.es/el-puerto-de-santa-maria/
+1102702;11027;El Puerto de Santa María;2;;58435;20539;697,14;9,72;81;600;ok;14,3;https://ciudadesendatos.es/el-puerto-de-santa-maria/
+1102703;11027;El Puerto de Santa María;3;;35412;12119;581,54;6,87;94;334;ok;19,7;https://ciudadesendatos.es/el-puerto-de-santa-maria/
+1102704;11027;El Puerto de Santa María;4;;50287;19986;551,51;8,46;69;256;ok;13,2;https://ciudadesendatos.es/el-puerto-de-santa-maria/
+2811501;28115;Pozuelo de Alarcón;1;;109180;34288;1200;13,17;94;2380;ok;13,2;https://ciudadesendatos.es/pozuelo-de-alarcon/
+2811502;28115;Pozuelo de Alarcón;2;;92919;30055;1286,16;14,29;98;1574;ok;16,6;https://ciudadesendatos.es/pozuelo-de-alarcon/
+2909401;29094;Vélez-Málaga;1;;31114;11576;500;5,72;97;607;ok;19,3;https://ciudadesendatos.es/velez-malaga/
+2909402;29094;Vélez-Málaga;2;;29464;11379;480,88;5,56;92;321;ok;19,6;https://ciudadesendatos.es/velez-malaga/
+2909403;29094;Vélez-Málaga;3;;34774;14478;565,63;7,5;84;1298;ok;19,5;https://ciudadesendatos.es/velez-malaga/
+2909404;29094;Vélez-Málaga;4;;37474;14096;650;8,38;93;167;ok;20,8;https://ciudadesendatos.es/velez-malaga/
+2909405;29094;Vélez-Málaga;5;;23060;10560;;;;1;no_mostrar;;https://ciudadesendatos.es/velez-malaga/
+4516801;45168;Toledo;1;;42441;18972;546,44;8,33;66,5;194;ok;15,5;https://ciudadesendatos.es/toledo/
+4516802;45168;Toledo;2;;37160;16898;509,54;8,33;64;183;ok;16,5;https://ciudadesendatos.es/toledo/
+4516803;45168;Toledo;3;;42945;18356;507,92;7,69;68;234;ok;14,2;https://ciudadesendatos.es/toledo/
+4516804;45168;Toledo;4;;39973;18644;546,67;8,24;66;279;ok;16,4;https://ciudadesendatos.es/toledo/
+4516805;45168;Toledo;5;;55440;20142;643,24;7,41;90;2605;ok;13,9;https://ciudadesendatos.es/toledo/
+4516806;45168;Toledo;6;;41199;15700;520;7,48;75;509;ok;15,1;https://ciudadesendatos.es/toledo/
+4516807;45168;Toledo;7;;36751;14470;550;6,85;85;1912;ok;18;https://ciudadesendatos.es/toledo/
+2816101;28161;Valdemoro;1;;49152;16327;675;8,93;83;2067;ok;16,5;https://ciudadesendatos.es/valdemoro/
+2816102;28161;Valdemoro;2;;45638;15884;689,39;8,97;85;1908;ok;18,1;https://ciudadesendatos.es/valdemoro/
+0820001;08200;Sant Boi de Llobregat;1;;36836;14770;650;11,87;55;649;ok;21,2;https://ciudadesendatos.es/sant-boi-de-llobregat/
+0820002;08200;Sant Boi de Llobregat;2;;45398;16909;744,31;10,71;68;1430;ok;19,7;https://ciudadesendatos.es/sant-boi-de-llobregat/
+0820003;08200;Sant Boi de Llobregat;3;;43083;16690;725;10,71;67;951;ok;20,2;https://ciudadesendatos.es/sant-boi-de-llobregat/
+0820004;08200;Sant Boi de Llobregat;4;;41831;16111;750;10,8;69;828;ok;21,5;https://ciudadesendatos.es/sant-boi-de-llobregat/
+0820005;08200;Sant Boi de Llobregat;5;;41041;14238;650;8,89;71;135;ok;19;https://ciudadesendatos.es/sant-boi-de-llobregat/
+0820006;08200;Sant Boi de Llobregat;6;;37670;14130;675,55;11,11;60;278;ok;21,5;https://ciudadesendatos.es/sant-boi-de-llobregat/
+2905401;29054;Fuengirola;1;;33268;12622;650;8,97;78;2741;ok;23,4;https://ciudadesendatos.es/fuengirola/
+2905402;29054;Fuengirola;2;;33511;12909;700;9,53;79;849;ok;25,1;https://ciudadesendatos.es/fuengirola/
+2905403;29054;Fuengirola;3;;36177;13791;700;9,9;85;1092;ok;23,2;https://ciudadesendatos.es/fuengirola/
+0309901;03099;Orihuela;1;;36880;13661;425,42;4,17;105;272;ok;13,8;https://ciudadesendatos.es/orihuela/
+0309902;03099;Orihuela;2;;41064;15134;450;4,18;112;281;ok;13,2;https://ciudadesendatos.es/orihuela/
+0309903;03099;Orihuela;3;;27763;9617;350;3,95;93;56;pocos_datos;15,1;https://ciudadesendatos.es/orihuela/
+0309904;03099;Orihuela;4;;33867;11721;408;4,39;100;247;ok;14,5;https://ciudadesendatos.es/orihuela/
+0309905;03099;Orihuela;5;;25716;11611;501,7;7,84;74;374;ok;23,4;https://ciudadesendatos.es/orihuela/
+0309906;03099;Orihuela;6;;31574;11840;406;4,38;97;42;pocos_datos;15,4;https://ciudadesendatos.es/orihuela/
+0309907;03099;Orihuela;7;;30818;11755;400;4,4;92,5;58;pocos_datos;15,6;https://ciudadesendatos.es/orihuela/
+0309908;03099;Orihuela;8;;32893;12366;;;;9;no_mostrar;;https://ciudadesendatos.es/orihuela/
+5200101;52001;Melilla;1;;57837;18078;585,55;7,39;97,5;54;pocos_datos;12,1;https://ciudadesendatos.es/melilla/
+5200102;52001;Melilla;2;;53834;18193;623,08;8,62;76;329;ok;13,9;https://ciudadesendatos.es/melilla/
+5200103;52001;Melilla;3;;33762;10490;571,07;9,93;58;150;ok;20,3;https://ciudadesendatos.es/melilla/
+5200104;52001;Melilla;4;;29372;8261;558,86;8,33;68;147;ok;22,8;https://ciudadesendatos.es/melilla/
+5200105;52001;Melilla;5;;28910;7743;545;8,16;62,5;36;pocos_datos;22,6;https://ciudadesendatos.es/melilla/
+5200106;52001;Melilla;6;;57315;19899;650;9,91;73;315;ok;13,6;https://ciudadesendatos.es/melilla/
+5200107;52001;Melilla;7;;51947;15950;590,55;8,87;66;602;ok;13,6;https://ciudadesendatos.es/melilla/
+5200108;52001;Melilla;8;;55900;17760;617,7;9,25;67;988;ok;13,3;https://ciudadesendatos.es/melilla/
+4516501;45165;Talavera de la Reina;1;;30762;11735;428,92;5,6;79;712;ok;16,7;https://ciudadesendatos.es/talavera-de-la-reina/
+4516502;45165;Talavera de la Reina;2;;37805;14855;450;4,93;92,5;1502;ok;14,3;https://ciudadesendatos.es/talavera-de-la-reina/
+4516503;45165;Talavera de la Reina;3;;30856;11954;420;5,15;80;1753;ok;16,3;https://ciudadesendatos.es/talavera-de-la-reina/
+4516504;45165;Talavera de la Reina;4;;28794;10963;400;5,23;75;618;ok;16,7;https://ciudadesendatos.es/talavera-de-la-reina/
+3603801;36038;Pontevedra;1;;41295;17164;500;5,91;92;1357;ok;14,5;https://ciudadesendatos.es/pontevedra/
+3603802;36038;Pontevedra;2;;43339;17780;535;6,61;91;3685;ok;14,8;https://ciudadesendatos.es/pontevedra/
+3603803;36038;Pontevedra;3;;31672;13664;377,5;4,29;88;72;pocos_datos;14,3;https://ciudadesendatos.es/pontevedra/
+3603804;36038;Pontevedra;4;;31480;13696;450;5,72;91;348;ok;17,2;https://ciudadesendatos.es/pontevedra/
+3603805;36038;Pontevedra;5;;29306;14121;;;;4;no_mostrar;;https://ciudadesendatos.es/pontevedra/
+3603806;36038;Pontevedra;6;;29226;13830;;;;1;no_mostrar;;https://ciudadesendatos.es/pontevedra/
+3603807;36038;Pontevedra;7;;32897;14744;;;;4;no_mostrar;;https://ciudadesendatos.es/pontevedra/
+4613101;46131;Gandia;1;;43716;17856;500;5,17;106;179;ok;13,7;https://ciudadesendatos.es/gandia/
+4613102;46131;Gandia;2;;35089;12765;466,67;4,65;107;1287;ok;16;https://ciudadesendatos.es/gandia/
+4613103;46131;Gandia;3;;32718;12512;473,33;5,2;92;285;ok;17,4;https://ciudadesendatos.es/gandia/
+4613104;46131;Gandia;4;;31281;13604;500;6,98;76;1143;ok;19,2;https://ciudadesendatos.es/gandia/
+4613105;46131;Gandia;5;;32538;12071;462,5;4,54;107;756;ok;17,1;https://ciudadesendatos.es/gandia/
+4613106;46131;Gandia;6;;34869;12877;477,72;4,96;106;470;ok;16,4;https://ciudadesendatos.es/gandia/
+4613107;46131;Gandia;7;;33592;12841;480;4,8;105;159;ok;17,1;https://ciudadesendatos.es/gandia/
+0818401;08184;Rubí;1;;48149;17093;682,35;8,34;73;166;ok;17;https://ciudadesendatos.es/rubi/
+0818402;08184;Rubí;2;;49005;16974;770;10,54;74;151;ok;18,9;https://ciudadesendatos.es/rubi/
+0818403;08184;Rubí;3;;40611;14211;700;8,76;78;972;ok;20,7;https://ciudadesendatos.es/rubi/
+0818404;08184;Rubí;4;;41595;15363;693,66;9,32;75;2901;ok;20;https://ciudadesendatos.es/rubi/
+5100101;51001;Ceuta;1;;73710;26595;754;10,32;80;785;ok;12,3;https://ciudadesendatos.es/ceuta/
+5100102;51001;Ceuta;2;;53879;17882;750;11,22;68;318;ok;16,7;https://ciudadesendatos.es/ceuta/
+5100103;51001;Ceuta;3;;48686;17234;638,26;8,82;71;350;ok;15,7;https://ciudadesendatos.es/ceuta/
+5100104;51001;Ceuta;4;;40452;12675;600;8,54;75;527;ok;17,8;https://ciudadesendatos.es/ceuta/
+5100105;51001;Ceuta;5;;33336;10746;550;8,82;65;231;ok;19,8;https://ciudadesendatos.es/ceuta/
+5100106;51001;Ceuta;6;;28644;7906;;;;19;no_mostrar;;https://ciudadesendatos.es/ceuta/
+0811301;08113;Manresa;1;;29115;12457;440,93;6,01;70;225;ok;18,2;https://ciudadesendatos.es/manresa/
+0811302;08113;Manresa;2;;41802;17031;534,56;6,5;85;1982;ok;15,3;https://ciudadesendatos.es/manresa/
+0811303;08113;Manresa;3;;33195;13429;480;6,35;82;662;ok;17,4;https://ciudadesendatos.es/manresa/
+0811304;08113;Manresa;4;;40700;16377;541,33;6,39;87;1679;ok;16;https://ciudadesendatos.es/manresa/
+0811305;08113;Manresa;5;;37449;14645;477,24;6;82;1156;ok;15,3;https://ciudadesendatos.es/manresa/
+0811306;08113;Manresa;6;;36079;14207;374,6;5,52;65;66;pocos_datos;12,5;https://ciudadesendatos.es/manresa/
+2804901;28049;Coslada;1;;45229;16186;748,64;9,65;79;1951;ok;19,9;https://ciudadesendatos.es/coslada/
+2804902;28049;Coslada;2;;44167;16595;706,08;9,76;73;1201;ok;19,2;https://ciudadesendatos.es/coslada/
+2804903;28049;Coslada;3;;41874;16059;725;9,37;83;575;ok;20,8;https://ciudadesendatos.es/coslada/
+2804904;28049;Coslada;4;;35756;14409;741,76;14,29;45;391;ok;24,9;https://ciudadesendatos.es/coslada/
+2905101;29051;Estepona;1;;37897;14124;675;8,22;89;1405;ok;21,4;https://ciudadesendatos.es/estepona/
+2905102;29051;Estepona;2;;34481;12564;605,5;7,63;86;866;ok;21,1;https://ciudadesendatos.es/estepona/
+2905103;29051;Estepona;3;;36895;13941;793,67;9,9;97;692;ok;25,8;https://ciudadesendatos.es/estepona/
+3502201;35022;Santa Lucía de Tirajana;1;;35076;14588;;;;4;no_mostrar;;https://ciudadesendatos.es/santa-lucia-de-tirajana/
+3502202;35022;Santa Lucía de Tirajana;2;;34917;12677;500;6,99;80;379;ok;17,2;https://ciudadesendatos.es/santa-lucia-de-tirajana/
+3502203;35022;Santa Lucía de Tirajana;3;;35283;12220;500;6,75;80;3580;ok;17;https://ciudadesendatos.es/santa-lucia-de-tirajana/
+2902501;29025;Benalmádena;1;;41402;16160;700;10,32;84,5;402;ok;20,3;https://ciudadesendatos.es/benalmadena/
+2902502;29025;Benalmádena;2;;36269;13439;688,33;9,09;86;1367;ok;22,8;https://ciudadesendatos.es/benalmadena/
+2902503;29025;Benalmádena;3;;32786;14083;694,39;10,81;71;2138;ok;25,4;https://ciudadesendatos.es/benalmadena/
+4100401;41004;Alcalá de Guadaíra;1;;37750;14746;507,92;6,29;81,5;146;ok;16,1;https://ciudadesendatos.es/alcala-de-guadaira/
+4100402;41004;Alcalá de Guadaíra;2;;35096;12894;500;6,73;80;164;ok;17,1;https://ciudadesendatos.es/alcala-de-guadaira/
+4100403;41004;Alcalá de Guadaíra;3;;32698;12605;500;6,13;87;328;ok;18,3;https://ciudadesendatos.es/alcala-de-guadaira/
+4100404;41004;Alcalá de Guadaíra;4;;36849;13145;489,15;6,28;82;721;ok;15,9;https://ciudadesendatos.es/alcala-de-guadaira/
+3412001;34120;Palencia;1;;46518;20812;451,18;5,73;84;348;ok;11,6;https://ciudadesendatos.es/palencia/
+3412002;34120;Palencia;2;;42180;19294;458,41;6,18;78;385;ok;13;https://ciudadesendatos.es/palencia/
+3412003;34120;Palencia;3;;39949;19221;451,75;5,87;80;383;ok;13,6;https://ciudadesendatos.es/palencia/
+3412004;34120;Palencia;4;;35792;16284;430,83;5,56;80;717;ok;14,4;https://ciudadesendatos.es/palencia/
+3412005;34120;Palencia;5;;37678;16811;454,17;5,79;86;1059;ok;14,5;https://ciudadesendatos.es/palencia/
+3412006;34120;Palencia;6;;32196;13539;435;5,54;89;359;ok;16,2;https://ciudadesendatos.es/palencia/
+3412007;34120;Palencia;7;;36442;16122;450;5,79;81;1581;ok;14,8;https://ciudadesendatos.es/palencia/
+0303101;03031;Benidorm;1;;30333;12875;540;7,25;76;1401;ok;21,4;https://ciudadesendatos.es/benidorm/
+0303102;03031;Benidorm;2;;30349;12795;561,5;9,31;61;2179;ok;22,2;https://ciudadesendatos.es/benidorm/
+0303103;03031;Benidorm;3;;31538;12657;520;7,43;72;1409;ok;19,8;https://ciudadesendatos.es/benidorm/
+0303104;03031;Benidorm;4;;32977;14040;575;9,17;66;1198;ok;20,9;https://ciudadesendatos.es/benidorm/
+1303401;13034;Ciudad Real;1;;43488;17855;475;6,06;87;1319;ok;13,1;https://ciudadesendatos.es/ciudad-real/
+1303402;13034;Ciudad Real;2;;38379;15689;420;5,56;79;1516;ok;13,1;https://ciudadesendatos.es/ciudad-real/
+1303403;13034;Ciudad Real;3;;37346;15762;420;5,99;76;986;ok;13,5;https://ciudadesendatos.es/ciudad-real/
+1303404;13034;Ciudad Real;4;;42231;17530;440;5,61;81;1325;ok;12,5;https://ciudadesendatos.es/ciudad-real/
+1303405;13034;Ciudad Real;5;;43588;16702;;;;15;no_mostrar;;https://ciudadesendatos.es/ciudad-real/
+4804401;48044;Getxo;1;;65914;25901;887,41;11,06;82,43;370;ok;16,2;https://ciudadesendatos.es/getxo/
+4804402;48044;Getxo;2;;64559;26254;904,11;11,25;85,02;1392;ok;16,8;https://ciudadesendatos.es/getxo/
+4804403;48044;Getxo;3;;66403;27101;899,59;11,75;78;842;ok;16,3;https://ciudadesendatos.es/getxo/
+2808001;28080;Majadahonda;1;;71267;23132;950;12,79;80;1808;ok;16;https://ciudadesendatos.es/majadahonda/
+2808002;28080;Majadahonda;2;;86529;27731;1270,33;13,45;106;2423;ok;17,6;https://ciudadesendatos.es/majadahonda/
+4622001;46220;Sagunt/Sagunto;1;;45790;19299;;;;0;no_mostrar;;https://ciudadesendatos.es/sagunt-sagunto/
+4622003;46220;Sagunt/Sagunto;3;;33409;13244;476,68;5,29;92;648;ok;17,1;https://ciudadesendatos.es/sagunt-sagunto/
+4622004;46220;Sagunt/Sagunto;4;;48134;17837;558,5;5,81;105;116;ok;13,9;https://ciudadesendatos.es/sagunt-sagunto/
+4622005;46220;Sagunt/Sagunto;5;;27328;9721;432,54;4,83;108;42;pocos_datos;19;https://ciudadesendatos.es/sagunt-sagunto/
+4622006;46220;Sagunt/Sagunto;6;;34101;14064;514,58;6,08;91;936;ok;18,1;https://ciudadesendatos.es/sagunt-sagunto/
+4622007;46220;Sagunt/Sagunto;7;;37810;15393;550;6,2;95;1173;ok;17,5;https://ciudadesendatos.es/sagunt-sagunto/
+4622008;46220;Sagunt/Sagunto;8;;49924;24136;541,18;7,4;81;40;pocos_datos;13;https://ciudadesendatos.es/sagunt-sagunto/
+1103201;11032;Sanlúcar de Barrameda;1;;27024;9460;405,51;6,1;74;139;ok;18;https://ciudadesendatos.es/sanlucar-de-barrameda/
+1103202;11032;Sanlúcar de Barrameda;2;;33785;12458;457,5;6,76;77;121;ok;16,2;https://ciudadesendatos.es/sanlucar-de-barrameda/
+1103203;11032;Sanlúcar de Barrameda;3;;35753;15316;490,84;6,82;76,5;310;ok;16,5;https://ciudadesendatos.es/sanlucar-de-barrameda/
+1103204;11032;Sanlúcar de Barrameda;4;;30092;12420;492,92;6,85;78,5;90;pocos_datos;19,7;https://ciudadesendatos.es/sanlucar-de-barrameda/
+1103205;11032;Sanlúcar de Barrameda;5;;29088;10487;500;6,61;81,5;284;ok;20,6;https://ciudadesendatos.es/sanlucar-de-barrameda/
+0805601;08056;Castelldefels;1;;48449;16959;900;11,51;80;1039;ok;22,3;https://ciudadesendatos.es/castelldefels/
+0805602;08056;Castelldefels;2;;45402;16847;900;12,12;76;1167;ok;23,8;https://ciudadesendatos.es/castelldefels/
+0805603;08056;Castelldefels;3;;58107;20192;955,5;11,95;86;520;ok;19,7;https://ciudadesendatos.es/castelldefels/
+0805604;08056;Castelldefels;4;;62663;22609;912,5;14,07;66;1031;ok;17,5;https://ciudadesendatos.es/castelldefels/
+0805605;08056;Castelldefels;5;;62578;23295;913,5;14,25;67;1138;ok;17,5;https://ciudadesendatos.es/castelldefels/
+3500401;35004;Arrecife;1;;39261;14160;550;7,22;78;1896;ok;16,8;https://ciudadesendatos.es/arrecife/
+3500402;35004;Arrecife;2;;37193;12141;500;7,03;72;2048;ok;16,1;https://ciudadesendatos.es/arrecife/
+0830701;08307;Vilanova i la Geltrú;1;;43875;18155;718,22;8,76;83;1224;ok;19,6;https://ciudadesendatos.es/vilanova-i-la-geltru/
+0830702;08307;Vilanova i la Geltrú;2;;43538;18780;750;9,34;82;1454;ok;20,7;https://ciudadesendatos.es/vilanova-i-la-geltru/
+0830703;08307;Vilanova i la Geltrú;3;;37158;15325;650;9,27;71;475;ok;21;https://ciudadesendatos.es/vilanova-i-la-geltru/
+0830704;08307;Vilanova i la Geltrú;4;;43836;16886;666,67;8,29;85;1239;ok;18,2;https://ciudadesendatos.es/vilanova-i-la-geltru/
+0830101;08301;Viladecans;1;;45970;17012;770;10,32;76;1289;ok;20,1;https://ciudadesendatos.es/viladecans/
+0830102;08301;Viladecans;2;;44752;16424;750;10,26;75;1618;ok;20,1;https://ciudadesendatos.es/viladecans/
+0816901;08169;El Prat de Llobregat;1;;46781;18353;750;10,71;67;580;ok;19,2;https://ciudadesendatos.es/el-prat-de-llobregat/
+0816902;08169;El Prat de Llobregat;2;;43250;17079;776,67;11,49;65;761;ok;21,5;https://ciudadesendatos.es/el-prat-de-llobregat/
+0816903;08169;El Prat de Llobregat;3;;43398;16620;771,46;10,71;70;984;ok;21,3;https://ciudadesendatos.es/el-prat-de-llobregat/
+0816904;08169;El Prat de Llobregat;4;;34342;12052;632,84;8,19;73;90;pocos_datos;22,1;https://ciudadesendatos.es/el-prat-de-llobregat/
+0816905;08169;El Prat de Llobregat;5;;44731;17270;795,65;11,17;68;687;ok;21,3;https://ciudadesendatos.es/el-prat-de-llobregat/
+1102201;11022;La Línea de la Concepción;1;;36240;14463;641,67;7,89;85;303;ok;21,2;https://ciudadesendatos.es/la-linea-de-la-concepcion/
+1102202;11022;La Línea de la Concepción;2;;37024;14650;600;7,84;79;314;ok;19,4;https://ciudadesendatos.es/la-linea-de-la-concepcion/
+1102203;11022;La Línea de la Concepción;3;;32112;12206;550;7,39;74;239;ok;20,6;https://ciudadesendatos.es/la-linea-de-la-concepcion/
+1102204;11022;La Línea de la Concepción;4;;26372;9976;515,73;6,95;76;71;pocos_datos;23,5;https://ciudadesendatos.es/la-linea-de-la-concepcion/
+1102205;11022;La Línea de la Concepción;5;;23629;8509;500;7,93;68;62;pocos_datos;25,4;https://ciudadesendatos.es/la-linea-de-la-concepcion/
+1102206;11022;La Línea de la Concepción;6;;24322;8633;;;;22;no_mostrar;;https://ciudadesendatos.es/la-linea-de-la-concepcion/
+1102207;11022;La Línea de la Concepción;7;;44417;16287;715;8,3;110,5;110;ok;19,3;https://ciudadesendatos.es/la-linea-de-la-concepcion/
+0809601;08096;Granollers;1;;43554;16277;655,88;8,72;74;1227;ok;18,1;https://ciudadesendatos.es/granollers/
+0809602;08096;Granollers;2;;46861;17690;708;8,87;83;951;ok;18,1;https://ciudadesendatos.es/granollers/
+0809603;08096;Granollers;3;;46297;17489;700,42;8,84;81;1152;ok;18,2;https://ciudadesendatos.es/granollers/
+0809604;08096;Granollers;4;;44754;16960;695;8,57;79;1079;ok;18,6;https://ciudadesendatos.es/granollers/
+1503601;15036;Ferrol;1;;35004;16521;466,46;5,64;85;384;ok;16;https://ciudadesendatos.es/ferrol/
+1503602;15036;Ferrol;2;;34117;15961;388,88;4,65;84;1475;ok;13,7;https://ciudadesendatos.es/ferrol/
+1503603;15036;Ferrol;3;;36042;17183;400;4,82;89;278;ok;13,3;https://ciudadesendatos.es/ferrol/
+1503604;15036;Ferrol;4;;42087;19359;418,85;4,5;94;188;ok;11,9;https://ciudadesendatos.es/ferrol/
+1503605;15036;Ferrol;5;;39353;17738;438,74;5,01;86;256;ok;13,4;https://ciudadesendatos.es/ferrol/
+1503606;15036;Ferrol;6;;30200;14440;400;4,76;86;603;ok;15,9;https://ciudadesendatos.es/ferrol/
+1503607;15036;Ferrol;7;;33152;14879;350;4,06;88;507;ok;12,7;https://ciudadesendatos.es/ferrol/
+1503608;15036;Ferrol;8;;34655;15992;360;4,27;85;103;ok;12,5;https://ciudadesendatos.es/ferrol/
+2004501;20045;Irun;1;;45413;19667;729,3;10,49;69,54;725;ok;19,3;https://ciudadesendatos.es/irun/
+2004502;20045;Irun;2;;44242;17747;726,99;9,62;76,27;819;ok;19,7;https://ciudadesendatos.es/irun/
+2004503;20045;Irun;3;;42624;17532;726,48;9,83;73,54;1865;ok;20,5;https://ciudadesendatos.es/irun/
+2004504;20045;Irun;4;;42454;17186;701,28;9,83;71,09;493;ok;19,8;https://ciudadesendatos.es/irun/
+2411501;24115;Ponferrada;1;;34124;15599;400;5;90;1240;ok;14,1;https://ciudadesendatos.es/ponferrada/
+2411502;24115;Ponferrada;2;;36203;16307;420;5,24;88;1914;ok;13,9;https://ciudadesendatos.es/ponferrada/
+2411503;24115;Ponferrada;3;;29418;13025;350;4,5;89;548;ok;14,3;https://ciudadesendatos.es/ponferrada/
+2411504;24115;Ponferrada;4;;38943;17031;;;;12;no_mostrar;;https://ciudadesendatos.es/ponferrada/
+2411505;24115;Ponferrada;5;;34474;14883;370;4,94;90,5;282;ok;12,9;https://ciudadesendatos.es/ponferrada/
+2411506;24115;Ponferrada;6;;26559;13739;;;;1;no_mostrar;;https://ciudadesendatos.es/ponferrada/
+2801301;28013;Aranjuez;1;;42410;15114;560;7,79;73;1084;ok;15,8;https://ciudadesendatos.es/aranjuez/
+2801302;28013;Aranjuez;2;;41825;14713;525;7,91;70;1337;ok;15,1;https://ciudadesendatos.es/aranjuez/
+2801303;28013;Aranjuez;3;;40478;14531;560,42;8,08;78;1319;ok;16,6;https://ciudadesendatos.es/aranjuez/
+2801304;28013;Aranjuez;4;;50682;16000;572,62;7,46;82;255;ok;13,6;https://ciudadesendatos.es/aranjuez/
+0300901;03009;Alcoi/Alcoy;1;;33098;15037;400;5,49;76;402;ok;14,5;https://ciudadesendatos.es/alcoi-alcoy/
+0300902;03009;Alcoi/Alcoy;2;;30767;13499;397,85;4,79;87;458;ok;15,5;https://ciudadesendatos.es/alcoi-alcoy/
+0300903;03009;Alcoi/Alcoy;3;;31247;13155;400;4,16;98;256;ok;15,4;https://ciudadesendatos.es/alcoi-alcoy/
+0300904;03009;Alcoi/Alcoy;4;;31706;13350;400;4,23;92;453;ok;15,1;https://ciudadesendatos.es/alcoi-alcoy/
+0300905;03009;Alcoi/Alcoy;5;;35971;14846;385;4,47;84;369;ok;12,8;https://ciudadesendatos.es/alcoi-alcoy/
+0300906;03009;Alcoi/Alcoy;6;;35316;14819;387,05;4,52;89;368;ok;13,2;https://ciudadesendatos.es/alcoi-alcoy/
+0300907;03009;Alcoi/Alcoy;7;;30253;12649;374,51;4,12;86;345;ok;14,9;https://ciudadesendatos.es/alcoi-alcoy/
+0300908;03009;Alcoi/Alcoy;8;;35522;14258;398,33;4,44;93;371;ok;13,5;https://ciudadesendatos.es/alcoi-alcoy/
+0608301;06083;Mérida;1;;36698;16516;446,98;5,35;80;419;ok;14,6;https://ciudadesendatos.es/merida/
+0608302;06083;Mérida;2;;36013;15731;443,63;5,17;83;328;ok;14,8;https://ciudadesendatos.es/merida/
+0608303;06083;Mérida;3;;39337;16005;432,17;5,28;86;856;ok;13,2;https://ciudadesendatos.es/merida/
+0608304;06083;Mérida;4;;32137;12239;406,12;4,8;99;647;ok;15,2;https://ciudadesendatos.es/merida/
+0608305;06083;Mérida;5;;26111;10979;;;;0;no_mostrar;;https://ciudadesendatos.es/merida/
+0608306;06083;Mérida;6;;33889;13568;430,5;4,98;91;488;ok;15,2;https://ciudadesendatos.es/merida/
+1814001;18140;Motril;1;;37069;13949;470;5,19;90;383;ok;15,2;https://ciudadesendatos.es/motril/
+1814002;18140;Motril;2;;34742;12328;460,83;5,24;97;216;ok;15,9;https://ciudadesendatos.es/motril/
+1814003;18140;Motril;3;;37935;14614;468,33;5,17;93;382;ok;14,8;https://ciudadesendatos.es/motril/
+1814004;18140;Motril;4;;30507;11193;428,41;5,3;82;474;ok;16,9;https://ciudadesendatos.es/motril/
+1814005;18140;Motril;5;;30405;11842;471,65;6,21;79;339;ok;18,6;https://ciudadesendatos.es/motril/
+0312201;03122;Sant Vicent del Raspeig/San Vicente del Raspeig;1;;34609;13018;550;5,95;96;1284;ok;19,1;https://ciudadesendatos.es/sant-vicent-del-raspeig-san-vicente-del-raspeig/
+0312202;03122;Sant Vicent del Raspeig/San Vicente del Raspeig;2;;35961;13828;616,28;6,76;94;1101;ok;20,6;https://ciudadesendatos.es/sant-vicent-del-raspeig-san-vicente-del-raspeig/
+0312203;03122;Sant Vicent del Raspeig/San Vicente del Raspeig;3;;43382;14906;562,36;7,05;82;370;ok;15,6;https://ciudadesendatos.es/sant-vicent-del-raspeig-san-vicente-del-raspeig/
+4927501;49275;Zamora;1;;38228;17965;437,5;4,86;94;1411;ok;13,7;https://ciudadesendatos.es/zamora/
+4927502;49275;Zamora;2;;34830;16446;403,88;5,02;88;1406;ok;13,9;https://ciudadesendatos.es/zamora/
+4927503;49275;Zamora;3;;30009;12919;375;4,94;88;230;ok;15;https://ciudadesendatos.es/zamora/
+4927504;49275;Zamora;4;;37853;16859;400;5,29;83;306;ok;12,7;https://ciudadesendatos.es/zamora/
+4927505;49275;Zamora;5;;29575;13358;390;4,64;92;512;ok;15,8;https://ciudadesendatos.es/zamora/
+0501901;05019;Ávila;1;;37389;17165;442,01;5,9;78;206;ok;14,2;https://ciudadesendatos.es/avila/
+0501902;05019;Ávila;2;;44628;21299;500;6,26;89;261;ok;13,4;https://ciudadesendatos.es/avila/
+0501903;05019;Ávila;3;;49483;19904;456,29;5,25;84,5;42;pocos_datos;11,1;https://ciudadesendatos.es/avila/
+0501904;05019;Ávila;4;;33948;14169;458,33;5,51;90;1273;ok;16,2;https://ciudadesendatos.es/avila/
+0501905;05019;Ávila;5;;34445;15255;471,89;6,04;84;1079;ok;16,4;https://ciudadesendatos.es/avila/
+0501906;05019;Ávila;6;;39440;16932;495,75;6,25;83;1469;ok;15,1;https://ciudadesendatos.es/avila/
+2811301;28113;Pinto;1;;43170;15330;700;9,53;82;1555;ok;19,5;https://ciudadesendatos.es/pinto/
+2811302;28113;Pinto;2;;47022;16948;691,67;9,34;83;1509;ok;17,7;https://ciudadesendatos.es/pinto/
+0306601;03066;Elda;1;;23349;9208;394,92;4,43;85;117;ok;20,3;https://ciudadesendatos.es/elda/
+0306602;03066;Elda;2;;28513;11721;401,8;4,91;86;139;ok;16,9;https://ciudadesendatos.es/elda/
+0306603;03066;Elda;3;;33280;12571;;;;0;no_mostrar;;https://ciudadesendatos.es/elda/
+0306604;03066;Elda;4;;30826;12124;401,63;4,31;98;703;ok;15,6;https://ciudadesendatos.es/elda/
+0306605;03066;Elda;5;;29331;11996;404,08;4,68;87;462;ok;16,5;https://ciudadesendatos.es/elda/
+2305501;23055;Linares;1;;33429;12727;397,45;4,31;92,5;482;ok;14,3;https://ciudadesendatos.es/linares/
+2305502;23055;Linares;2;;29418;11603;380;4,06;100;85;pocos_datos;15,5;https://ciudadesendatos.es/linares/
+2305503;23055;Linares;3;;25728;10153;370;3,99;92,5;140;ok;17,3;https://ciudadesendatos.es/linares/
+2305504;23055;Linares;4;;34866;14254;380;3,98;89;421;ok;13,1;https://ciudadesendatos.es/linares/
+2305505;23055;Linares;5;;35101;13828;380;4,24;84;126;ok;13;https://ciudadesendatos.es/linares/
+2305506;23055;Linares;6;;31785;13602;375;3,99;95;215;ok;14,2;https://ciudadesendatos.es/linares/
+2305507;23055;Linares;7;;42355;15230;375;4,41;84;146;ok;10,6;https://ciudadesendatos.es/linares/
+2305508;23055;Linares;8;;26693;10216;;;;2;no_mostrar;;https://ciudadesendatos.es/linares/
+3501901;35019;San Bartolomé de Tirajana;1;;31390;15138;;;;0;no_mostrar;;https://ciudadesendatos.es/san-bartolome-de-tirajana/
+3501902;35019;San Bartolomé de Tirajana;2;;35440;12837;500;7,32;71;51;pocos_datos;16,9;https://ciudadesendatos.es/san-bartolome-de-tirajana/
+3501903;35019;San Bartolomé de Tirajana;3;;36760;15675;612,6;9,15;72;1567;ok;20;https://ciudadesendatos.es/san-bartolome-de-tirajana/
+3501904;35019;San Bartolomé de Tirajana;4;;37700;13873;563,37;8,59;70;374;ok;17,9;https://ciudadesendatos.es/san-bartolome-de-tirajana/
+2212501;22125;Huesca;1;;32084;13649;465,08;7,79;62;640;ok;17,4;https://ciudadesendatos.es/huesca/
+2212502;22125;Huesca;2;;37259;15597;513,32;6,61;82;804;ok;16,5;https://ciudadesendatos.es/huesca/
+2212503;22125;Huesca;3;;43424;17856;544,15;7,37;75;1410;ok;15;https://ciudadesendatos.es/huesca/
+2212504;22125;Huesca;4;;29712;11018;412,29;6,23;68;500;ok;16,7;https://ciudadesendatos.es/huesca/
+2212505;22125;Huesca;5;;41239;17721;510;6,56;78;315;ok;14,8;https://ciudadesendatos.es/huesca/
+2212506;22125;Huesca;6;;42479;18917;530,73;5,68;100;263;ok;15;https://ciudadesendatos.es/huesca/
+2212507;22125;Huesca;7;;41743;17174;532,5;5,76;102;401;ok;15,3;https://ciudadesendatos.es/huesca/
+2212508;22125;Huesca;8;;43599;18888;531,09;6,14;82;432;ok;14,6;https://ciudadesendatos.es/huesca/
+0701101;07011;Calvià;1;;55251;19771;;;;25;no_mostrar;;https://ciudadesendatos.es/calvia/
+0701102;07011;Calvià;2;;64912;25339;950;15,42;71;560;ok;17,6;https://ciudadesendatos.es/calvia/
+0701103;07011;Calvià;3;;40878;16084;750;12,08;61;1124;ok;22;https://ciudadesendatos.es/calvia/
+0701104;07011;Calvià;4;;45096;15893;750;10,62;74;258;ok;20;https://ciudadesendatos.es/calvia/
+0701105;07011;Calvià;5;;42949;17297;753,33;13,21;62;997;ok;21;https://ciudadesendatos.es/calvia/
+0701106;07011;Calvià;6;;43245;16405;722,17;11,75;63;272;ok;20;https://ciudadesendatos.es/calvia/
+0702602;07026;Eivissa;2;;38062;16555;840;14,63;56;231;ok;26,5;https://ciudadesendatos.es/eivissa/
+0702603;07026;Eivissa;3;;60007;24005;1100;14,71;80;697;ok;22;https://ciudadesendatos.es/eivissa/
+0702604;07026;Eivissa;4;;54752;18086;900;12,3;81;4575;ok;19,7;https://ciudadesendatos.es/eivissa/
+1607801;16078;Cuenca;1;;36881;19285;404;5,85;77;52;pocos_datos;13,1;https://ciudadesendatos.es/cuenca/
+1607802;16078;Cuenca;2;;37807;18946;431,67;6,18;78;182;ok;13,7;https://ciudadesendatos.es/cuenca/
+1607803;16078;Cuenca;3;;41458;17401;515;5,82;108;579;ok;14,9;https://ciudadesendatos.es/cuenca/
+1607804;16078;Cuenca;4;;36804;15043;500;5,56;97;2111;ok;16,3;https://ciudadesendatos.es/cuenca/
+1213501;12135;Vila-real;1;;41140;16297;450;4,67;91,5;334;ok;13,1;https://ciudadesendatos.es/vila-real/
+1213502;12135;Vila-real;2;;39866;14715;475;4,93;103;1008;ok;14,3;https://ciudadesendatos.es/vila-real/
+1213503;12135;Vila-real;3;;37040;14416;427,37;4,81;92,5;306;ok;13,8;https://ciudadesendatos.es/vila-real/
+1213504;12135;Vila-real;4;;36163;13677;452,5;4,9;99;308;ok;15;https://ciudadesendatos.es/vila-real/
+4109501;41095;Utrera;1;;32359;12753;450;4,91;96;135;ok;16,7;https://ciudadesendatos.es/utrera/
+4109502;41095;Utrera;2;;33451;12524;450;6,03;75;234;ok;16,1;https://ciudadesendatos.es/utrera/
+4109503;41095;Utrera;3;;30747;11493;450;5,63;92;193;ok;17,6;https://ciudadesendatos.es/utrera/
+4109504;41095;Utrera;4;;35359;13019;468,65;5,91;89;46;pocos_datos;15,9;https://ciudadesendatos.es/utrera/
+4109505;41095;Utrera;5;;32739;11654;450;4,93;98;144;ok;16,5;https://ciudadesendatos.es/utrera/
+0812401;08124;Mollet del Vallès;1;;40539;15199;669,07;8,16;81;898;ok;19,8;https://ciudadesendatos.es/mollet-del-valles/
+0812402;08124;Mollet del Vallès;2;;43961;17069;710,63;8,9;80;819;ok;19,4;https://ciudadesendatos.es/mollet-del-valles/
+0812403;08124;Mollet del Vallès;3;;42071;15458;650;8,39;78;1311;ok;18,5;https://ciudadesendatos.es/mollet-del-valles/
+4019401;40194;Segovia;1;;48241;21662;700;8,22;83;400;ok;17,4;https://ciudadesendatos.es/segovia/
+4019402;40194;Segovia;2;;40986;18059;600;8;78;231;ok;17,6;https://ciudadesendatos.es/segovia/
+4019403;40194;Segovia;3;;44806;19214;600;6,82;87;949;ok;16,1;https://ciudadesendatos.es/segovia/
+4019404;40194;Segovia;4;;37972;15823;525;6,7;83;1233;ok;16,6;https://ciudadesendatos.es/segovia/
+4019405;40194;Segovia;5;;37465;14783;550;7,25;73;614;ok;17,6;https://ciudadesendatos.es/segovia/
+4019406;40194;Segovia;6;;36829;15066;524,87;6,5;82;385;ok;17,1;https://ciudadesendatos.es/segovia/
+4019407;40194;Segovia;7;;39412;15621;500;6,05;83;478;ok;15,2;https://ciudadesendatos.es/segovia/
+3908701;39087;Torrelavega;1;;36194;15883;500;6,07;84;962;ok;16,6;https://ciudadesendatos.es/torrelavega/
+3908702;39087;Torrelavega;2;;30932;12833;452,47;5,94;77;553;ok;17,6;https://ciudadesendatos.es/torrelavega/
+3908703;39087;Torrelavega;3;;31241;13332;450;6,71;67;568;ok;17,3;https://ciudadesendatos.es/torrelavega/
+3908704;39087;Torrelavega;4;;37021;15182;473,71;6,56;83;318;ok;15,4;https://ciudadesendatos.es/torrelavega/
+3908705;39087;Torrelavega;5;;32049;13326;400;5,92;70;81;pocos_datos;15;https://ciudadesendatos.es/torrelavega/

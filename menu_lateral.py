@@ -18,6 +18,7 @@ import html
 
 import alquiler_barato
 import comparador_ciudades
+import descarga_datos
 import herramienta_sueldo
 import mapa_precios
 import rankings_temas
@@ -57,6 +58,7 @@ def _grupos(gw, todas):
             (f"{mapa_precios.SLUG}/", "Mapa de precios de España"),
             (f"{comparador_ciudades.SLUG}/", "Comparar ciudades"),
             (f"{herramienta_sueldo.SLUG}/", herramienta_sueldo.TITULO),
+            (f"{descarga_datos.SLUG}/", "Descargar datos (CSV y JSON)"),
         ], False),
         ("Rankings", [(f"rankings/{s}/", CORTOS.get(s, t)) for s, t in rankings], False),
         ("Dónde alquilar más barato", [(f"{alquiler_barato.CARPETA}/{cap['slug']}/", gw.nombre_comun(cap))
