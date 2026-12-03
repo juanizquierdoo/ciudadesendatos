@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 03/12/2026: páginas «Quiénes somos» y «Contacto» (B-56, revisión de AdSense)
+- El correo de AdSense dice que estas dos secciones son imprescindibles. No existían: solo había aviso legal, privacidad y cookies.
+- Nuevo módulo `sobre_la_web.py`: /quienes-somos/ (qué es la web, fuentes, cómo trabajamos, licencia) y /contacto/ (correo, para qué escribir, qué no hacemos, privacidad). Sin formulario. Sin el nombre del titular (decisión del 22/11/2026): «Quiénes somos» enlaza al aviso legal; para mostrarlo, rellenar `QUIEN`.
+- Enlazadas en el pie de todas las páginas (la columna «Información legal» pasa a llamarse «Sobre la web») y en el menú lateral (grupo «Sobre la web»). En el sitemap. JSON-LD AboutPage y ContactPage.
+- Tests: nuevo `tests/test_sobre_la_web.py` (4 comprobaciones). Todos los tests OK (ejecutados por partes). 196 páginas. No revisadas en un navegador real.
+
 ## 30/11/2026: AdSense, verificación del sitio (petición de Juan)
 - Todas las páginas (194) llevan en el <head> la etiqueta meta `google-adsense-account` (ca-pub-9820756847717568) y la web tiene `/ads.txt` con la línea de la cuenta. Constantes ADSENSE_CLIENTE y ADSENSE_ADS_TXT en `generar_web.py`.
 - El script de anuncios (adsbygoogle.js) NO se publica todavía: solo se añade con `paginas_legales.ANUNCIOS = True`, porque conecta con Google y puede poner cookies, y la política de cookies dice que no hay ninguna. Verificación en AdSense con el método «Etiqueta meta».

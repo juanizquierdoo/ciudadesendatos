@@ -23,6 +23,7 @@ import comparador_ciudades   # comparador de 2 a 4 ciudades (Fase 2, B-35)
 import mapa_precios   # mapa de precios de España por municipios y distritos (/mapa/)
 import alquiler_barato   # páginas de alquiler barato por comunidad y por provincia (B-38)
 import paginas_legales
+import sobre_la_web
 import descarga_datos   # descarga de datos en CSV y JSON (Fase 2, B-54)
 import menu_lateral   # menú lateral con todas las secciones (botón de tres rayas, 28/11/2026)
 
@@ -276,7 +277,9 @@ def pie(root):
     """Pie común: fondo azul oscuro, letra pequeña, secciones, enlaces legales, fuentes y licencia."""
     legales = ""
     if paginas_legales.completo():   # sin datos del titular no se publican las páginas legales (B-04)
-        legales = ('<nav class="legal" aria-label="Información legal"><p class="pie-tit">Información legal</p><ul>'
+        # «Sobre la web»: quiénes somos y contacto (sobre_la_web.py, B-56) y después las páginas legales
+        legales = ('<nav class="legal" aria-label="Sobre la web e información legal"><p class="pie-tit">Sobre la web</p><ul>'
+                   + sobre_la_web.enlaces(root)
                    + "".join(f'<li><a href="{root}{c}/">{esc(t)}</a></li>' for c, t in paginas_legales.PAGINAS.items())
                    + "</ul></nav>")
     return ('<footer><div class="pie"><div class="pie-cols">'
@@ -1066,6 +1069,9 @@ tbody tr:hover{background:var(--surface)}
 .legal-hero h1{font-size:clamp(24px,4vw,30px);margin:0 0 4px}
 .legal-hero .lead{font-size:14px;color:var(--muted);margin:0}
 .legal-texto{font-size:15px;line-height:1.6}
+.sobre h2{margin-top:32px}
+.contacto-correo{font-size:20px;font-weight:600;margin:4px 0 12px}
+.actualizado{font-size:14px;color:var(--muted);margin-top:32px}
 .legal-texto h2{font-size:18px;margin:30px 0 6px}
 .legal-texto .titular{font-size:13px;color:var(--muted)}
 .legal-texto .titular a{color:var(--muted);font-weight:400}
@@ -1232,6 +1238,7 @@ def main():
     urls_temas += mapa_precios.generar(sys.modules[__name__], todas)
     urls_temas += alquiler_barato.generar(sys.modules[__name__], todas)
     urls_temas += descarga_datos.generar(sys.modules[__name__], todas)
+    urls_temas += sobre_la_web.generar(sys.modules[__name__], todas)
     for c in todas:
         escribir(WEB / c["slug"] / "index.html", pagina_ciudad(c, todas, rank_n))
     if COMUNIDADES:

@@ -22,6 +22,7 @@ import descarga_datos
 import herramienta_sueldo
 import mapa_precios
 import rankings_temas
+import sobre_la_web
 
 # Nombres cortos para el menú (los títulos completos son largos para un panel estrecho).
 # Si un ranking no está aquí, se usa su título completo.
@@ -63,6 +64,7 @@ def _grupos(gw, todas):
         ("Rankings", [(f"rankings/{s}/", CORTOS.get(s, t)) for s, t in rankings], False),
         ("Dónde alquilar más barato", [(f"{alquiler_barato.CARPETA}/{cap['slug']}/", gw.nombre_comun(cap))
                                        for cap, _ in alquiler_barato.provincias(todas)], True),
+        ("Sobre la web", sobre_la_web.menu(), False),
     ]
 
 

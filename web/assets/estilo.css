@@ -148,6 +148,9 @@ tbody tr:hover{background:var(--surface)}
 .legal-hero h1{font-size:clamp(24px,4vw,30px);margin:0 0 4px}
 .legal-hero .lead{font-size:14px;color:var(--muted);margin:0}
 .legal-texto{font-size:15px;line-height:1.6}
+.sobre h2{margin-top:32px}
+.contacto-correo{font-size:20px;font-weight:600;margin:4px 0 12px}
+.actualizado{font-size:14px;color:var(--muted);margin-top:32px}
 .legal-texto h2{font-size:18px;margin:30px 0 6px}
 .legal-texto .titular{font-size:13px;color:var(--muted)}
 .legal-texto .titular a{color:var(--muted);font-weight:400}
