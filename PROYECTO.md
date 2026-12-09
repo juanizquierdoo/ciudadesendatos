@@ -174,3 +174,8 @@ En paralelo, cuando Juan tenga el dominio: Fase 1 (publicar en GitHub Pages, pá
 
 ## Quiénes somos y Contacto (03/12/2026)
 - Hecho B-56 (AdSense las pide): `sobre_la_web.py` genera /quienes-somos/ y /contacto/; `generar_web.py` lo llama (pie, main, sitemap) y `menu_lateral.py` (grupo «Sobre la web»). El correo sale de `paginas_legales.TITULAR`. Si cambia algo que estas páginas afirman (fuentes, publicidad, analítica, formulario), revisar sus textos y `ACTUALIZADO`. Test: `tests/test_sobre_la_web.py`.
+
+## AdSense rechazado por «contenido de poco valor» (09/12/2026)
+- Diagnóstico y cambios en CHANGELOG. Hecho: /metodologia/ (en `sobre_la_web.py`, junto a Quiénes somos y Contacto).
+- Plan: Juan sube los commits (`git push`); artículos de análisis escritos a mano (B-58, aprobado); revisar los 4 rankings casi duplicados con Search Console (B-59); volver a pedir la revisión no antes del 18/01/2027 y con las condiciones de B-57. No pulsar «Confirmo que he resuelto los problemas» antes.
+

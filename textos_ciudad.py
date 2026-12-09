@@ -235,5 +235,6 @@ def seccion_claves(c, todas, anio, ambito):
         return ""
     cuerpo = "".join(f"<p>{p}</p>" for p in parrafos)
     return (f'<section id="claves" class="claves"><h2>Qué dicen los datos de {esc(c["nombre"])}</h2>{cuerpo}'
-            f'<p class="sub" style="font-size:14px">Texto generado automáticamente a partir de los datos oficiales de esta página '
-            f'(Ministerio de Vivienda e INE, {anio}). La mediana es el valor que deja la mitad de las ciudades por encima y la otra mitad por debajo.</p></section>')
+            f'<p class="sub" style="font-size:14px">Texto calculado con reglas fijas a partir de los datos oficiales de esta página '
+            f'(Ministerio de Vivienda e INE, {anio}). La mediana es el valor que deja la mitad de las ciudades por encima y la otra mitad por debajo. '
+            f'Cómo se calcula cada cifra: <a href="../metodologia/">metodología</a>.</p></section>')

@@ -1,4 +1,4 @@
-"""Páginas «Quiénes somos» y «Contacto» de ciudadesendatos (B-56, revisión de AdSense).
+"""Páginas «Quiénes somos», «Metodología» y «Contacto» de ciudadesendatos (B-56 y B-04, revisión de AdSense).
 
 generar_web.py llama a generar(), enlaces_pie() y menu(); menu_lateral.py llama a menu().
 Este módulo no toca nada más.
@@ -15,8 +15,10 @@ Reglas:
 import html
 
 import paginas_legales
+import paro
+import precio_vivienda
 
-ACTUALIZADO = "03/12/2026"   # cámbialo cada vez que cambie el texto de estas páginas
+ACTUALIZADO = "09/12/2026"   # cámbialo cada vez que cambie el texto de estas páginas
 PUBLICADA_DESDE = "noviembre de 2026"
 
 # Texto opcional sobre la persona que hace la web (vacío = no se muestra nombre).
@@ -24,6 +26,7 @@ QUIEN = ""
 
 PAGINAS = {   # carpeta -> texto del enlace
     "quienes-somos": "Quiénes somos",
+    "metodologia": "Metodología",
     "contacto": "Contacto",
 }
 
@@ -88,6 +91,81 @@ def _quienes(gw, root, todas):
 <p>La información de esta web es orientativa y no constituye asesoramiento inmobiliario ni financiero. Más detalles en el <a href="{root}aviso-legal/">aviso legal</a>.</p></section>"""
 
 
+def _metodologia(gw, root, todas):
+    n = len(todas)
+    a = gw.ANIO
+    con_distritos = sum(1 for c in todas if c.get("distritos"))
+    return f"""
+<section id="resumen"><h2>En pocas palabras</h2>
+<p>Todas las cifras de ciudadesendatos salen de estadísticas oficiales y abiertas. No hacemos encuestas ni copiamos precios de portales inmobiliarios. Lo que sí hacemos es juntar fuentes que normalmente están separadas (alquiler, renta, paro, precio de compra y población), ponerlas en la misma página y calcular algunos indicadores propios para compararlas. Esta página explica qué mide cada cifra, cómo calculamos lo que es nuestro y qué límites tiene. Si algo no está claro, <a href="{root}contacto/">escríbenos</a>.</p></section>
+
+<section id="ciudades"><h2>Qué ciudades aparecen</h2>
+<p>Hay una ficha para cada municipio de más de 50.000 habitantes que tenga un dato de alquiler fiable: hoy son {n}. Los municipios más pequeños no tienen ficha propia porque en muchos de ellos hay muy pocos alquileres declarados para dar una cifra fiable, aunque sí aparecen en el <a href="{root}mapa/">mapa de precios</a> cuando tienen dato. De esas {n} ciudades, {con_distritos} tienen además el desglose por distritos.</p></section>
+
+<section id="alquiler"><h2>Precio del alquiler</h2>
+<p><strong>Qué es:</strong> la mediana de los alquileres de vivienda habitual que los propietarios declararon en el IRPF de {a}. La publica el Ministerio de Vivienda y Agenda Urbana en el Sistema Estatal de Referencia del Precio del Alquiler de Vivienda (SERPAVI). Usamos solo pisos (vivienda colectiva), no casas unifamiliares, y el SERPAVI ya excluye los alquileres entre familiares.</p>
+<p><strong>Por qué es más baja que en los portales:</strong> son contratos reales, también los firmados hace años, y no precios de anuncios de pisos que se ofrecen hoy. Un portal refleja lo que pide quien anuncia un piso ahora; el SERPAVI, lo que paga de verdad quien ya vive de alquiler. Las dos cifras son útiles, pero responden a preguntas distintas.</p>
+<p><strong>Mediana:</strong> es el alquiler que deja la mitad de los pisos por debajo y la otra mitad por encima. La usamos en lugar de la media porque unos pocos pisos muy caros no la mueven. También damos el rango en el que está la mitad central de los pisos (del percentil 25 al 75) y el precio por metro cuadrado, que permite comparar ciudades con pisos de distinto tamaño.</p>
+<p><strong>Cambio de un año a otro:</strong> lo calculamos con el precio por metro cuadrado, porque el alquiler mensual también cambia si un año se declaran pisos más grandes o más pequeños. La serie empieza en 2011.</p></section>
+
+<section id="fiabilidad"><h2>Cuándo no mostramos una cifra</h2>
+<p>Una mediana calculada con pocos pisos puede cambiar mucho por unos pocos contratos. Por eso seguimos siempre la misma regla, según el número de pisos alquilados declarados:</p>
+<ul>
+<li><strong>100 o más:</strong> se muestra el alquiler.</li>
+<li><strong>De 30 a 99:</strong> se muestra con un aviso de que hay pocos datos.</li>
+<li><strong>Menos de 30:</strong> no se muestra; la tabla pone una raya. Preferimos no dar un número antes que dar uno poco fiable.</li>
+</ul>
+<p>Si un dato no existe en la fuente oficial, la web dice que no está disponible. Nunca se estima ni se rellena.</p></section>
+
+<section id="renta"><h2>Renta de los hogares</h2>
+<p>Es la renta neta media por hogar del Atlas de Distribución de Renta de los Hogares del INE, que se calcula con datos tributarios (Agencia Tributaria y haciendas forales). «Neta» quiere decir después de impuestos y cotizaciones. La serie de renta empieza en 2015. El mismo Atlas nos da la población, la edad media, el tamaño medio del hogar y el porcentaje de hogares de una persona.</p></section>
+
+<section id="peso"><h2>Peso del alquiler sobre la renta (estimación propia)</h2>
+<p>Es el indicador con el que ordenamos las ciudades por lo que cuesta vivir de alquiler en ellas:</p>
+<p class="formula"><strong>Peso del alquiler = alquiler mediano mensual × 12 ÷ renta neta media del hogar</strong></p>
+<p>Por ejemplo, un alquiler mediano de 600 € al mes son 7.200 € al año; si la renta media de los hogares de la ciudad es de 40.000 €, el peso es del 18 %.</p>
+<p><strong>Límites:</strong> es una aproximación. Compara la mediana de lo que pagan los inquilinos con la media de todos los hogares, también los que tienen la casa en propiedad, que suelen tener más ingresos. Por eso no es el porcentaje que paga un inquilino concreto, sino una forma de comparar ciudades entre sí. En zonas turísticas (costa e islas) puede quedarse corto, porque la renta es la de quien ya vive allí y no la de quien llega de fuera a buscar piso.</p>
+<p>El <a href="{root}rankings/sueldo-para-vivir-de-alquiler/">sueldo necesario para alquilar</a> y la <a href="{root}donde-vivir-con-mi-sueldo/">calculadora de dónde vivir con tu sueldo</a> usan la regla habitual de no dedicar más del 30 % de los ingresos al alquiler. Es una referencia orientativa, no un requisito legal ni bancario.</p></section>
+
+<section id="distritos"><h2>Distritos y barrios</h2>
+<p>Los distritos de la web son los <strong>distritos censales</strong> del INE, los mismos para los que hay datos oficiales de alquiler y de renta. No siempre coinciden con los distritos que usa cada ayuntamiento, y el INE solo los identifica con un número. Para que se sepa qué zona es cada uno:</p>
+<ul>
+<li><strong>Nombre oficial:</strong> solo lo ponemos si el ayuntamiento publica un fichero con licencia abierta y comprobamos que sus secciones censales coinciden una a una con las del INE (por ejemplo, Barcelona y Bilbao).</li>
+<li><strong>Barrios:</strong> cuando el ayuntamiento publica sus barrios, o si no los hay en OpenStreetMap, indicamos qué barrios forman cada distrito, cruzando sus calles con el callejero del INE. La ficha dice de dónde sale cada lista.</li>
+<li><strong>Calles principales:</strong> si no hay barrios, describimos el distrito por sus núcleos de población o por las calles que pasan por más secciones censales, según el callejero del censo electoral del INE.</li>
+</ul>
+<p>El mapa de distritos de las fichas es <strong>esquemático</strong>: cada casilla es un distrito en su posición aproximada, no su forma real. El <a href="{root}mapa/">mapa de España</a> sí usa los límites oficiales de las secciones censales del INE.</p></section>
+
+<section id="paro"><h2>Paro registrado</h2>
+<p>Son las personas inscritas como paradas en las oficinas públicas de empleo el último día del mes, según el Servicio Público de Empleo Estatal (SEPE). Comparamos siempre el mismo mes de cada año (octubre) para que no influya la temporada.</p>
+<p>No es la tasa de paro de la Encuesta de Población Activa, que el INE no publica por municipios. Para comparar ciudades calculamos los <strong>parados por cada 100 habitantes de 18 a 64 años</strong> (paro registrado ÷ población de esa edad según el INE × 100). Es una estimación propia y no una tasa oficial. Datos descargados el {paro.DESCARGA}.</p></section>
+
+<section id="compra"><h2>Precio de compra y rentabilidad del alquiler</h2>
+<p>El precio de compra es el <strong>valor tasado medio por metro cuadrado</strong> de la vivienda libre que publica el Ministerio de Transportes y Movilidad Sostenible cada trimestre, para municipios de más de 25.000 habitantes. Sale de las tasaciones que se hacen sobre todo para conceder hipotecas: no es el precio final de venta ni el de los anuncios. Última actualización de la fuente: {precio_vivienda.PUBLICADO}.</p>
+<p>Con él calculamos dos estimaciones propias, siempre con datos del mismo año ({a}) para no mezclar periodos:</p>
+<ul>
+<li><strong>Rentabilidad bruta del alquiler</strong> = alquiler mediano por m² × 12 ÷ valor tasado medio por m² del año. No descuenta gastos, impuestos ni meses sin inquilino.</li>
+<li><strong>Veces la renta</strong> = valor tasado medio × superficie mediana de los pisos alquilados ÷ renta neta media del hogar. Indica cuántos años de ingresos de un hogar medio cuesta un piso tipo.</li>
+</ul></section>
+
+<section id="textos"><h2>Cómo se escriben los textos de las fichas</h2>
+<p>Los párrafos de cada ficha («Qué dicen los datos», la evolución de precios, el paro…) se escriben con reglas fijas a partir de las cifras de la propia ficha: comparan la ciudad con la mediana de las {n} ciudades, con su provincia y con años anteriores. No contienen opiniones ni datos que no estén en la página. Así, cuando llegan datos nuevos, todos los textos se rehacen a la vez y ninguno se queda desfasado.</p></section>
+
+<section id="control"><h2>Cómo comprobamos que no hay errores</h2>
+<ul>
+<li>Cada vez que se rehace la web, unas comprobaciones automáticas verifican que las cifras de Madrid, Valencia y Valladolid coinciden exactamente con las calculadas a mano a partir de la fuente oficial.</li>
+<li>También comprueban que ninguna página muestra un hueco en lugar de un dato, que todos los enlaces internos funcionan y que cada página cita su fuente y su fecha.</li>
+<li>Los datos que extraemos de ficheros oficiales se cotejan con el fichero original, y los desgloses (por sexo, edad o sector) tienen que sumar el total.</li>
+<li>Si encuentras un error, <a href="{root}contacto/">avísanos</a>: lo comprobamos con la fuente y lo corregimos.</li>
+</ul></section>
+
+<section id="actualizacion"><h2>Cada cuánto se actualiza</h2>
+<p>Cada mes revisamos si las fuentes han publicado datos nuevos. Como referencia, el alquiler del SERPAVI y la renta del INE se publican una vez al año (con datos de dos años antes, porque salen de las declaraciones de la renta), el valor tasado cada trimestre, el paro registrado cada mes y el callejero del INE dos veces al año. Cada página indica la fecha de sus datos.</p></section>
+
+<section id="descargar"><h2>Usa los datos</h2>
+<p>Todos los datos elaborados se pueden <a href="{root}descargar-datos/">descargar en CSV y JSON</a> con licencia CC BY 4.0. Las fuentes originales, sus licencias y sus enlaces están en <a href="{root}quienes-somos/#datos">Quiénes somos</a> y al pie de cada página.</p></section>"""
+
+
 def _contacto(gw, root, todas):
     return f"""
 <section id="correo"><h2>Escríbenos</h2>
@@ -114,6 +192,9 @@ CONTENIDO = {
     "quienes-somos": (_quienes, "AboutPage", "Quiénes somos: qué es ciudadesendatos y de dónde salen sus datos",
                       "Qué es ciudadesendatos, de dónde salen sus datos oficiales (Ministerio de Vivienda, INE, SEPE y Ministerio de Transportes) y cómo trabajamos.",
                       "Un portal independiente con datos oficiales sobre las ciudades de España, explicados y con su fuente."),
+    "metodologia": (_metodologia, "WebPage", "Metodología: cómo calculamos los datos de cada ciudad",
+                    "Qué mide cada cifra (alquiler del SERPAVI, renta del INE, paro del SEPE, valor tasado), cómo calculamos el peso del alquiler sobre la renta y sus límites.",
+                    "Qué mide cada cifra, cómo calculamos los indicadores propios y cuándo preferimos no dar un dato."),
     "contacto": (_contacto, "ContactPage", "Contacto de ciudadesendatos",
                  "Cómo contactar con ciudadesendatos: avisar de un dato erróneo, proponer datos nuevos, problemas con la web o reutilizar los datos.",
                  "¿Has visto un dato que no cuadra, echas algo de menos o quieres usar nuestros datos? Escríbenos."),

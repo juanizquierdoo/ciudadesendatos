@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 09/12/2026: AdSense rechaza la web por «contenido de poco valor»; página de metodología
+- Aviso de AdSense del 09/12/2026: «Contenido de poco valor». Diagnóstico: (1) web de 3 semanas con unos 10 clics a la semana (AdSense pide presencia constante e interés de los usuarios); (2) 151 de 196 páginas son fichas de plantilla y solo un 13 % de sus 5-gramas (números sustituidos) no se repite en más de 3 páginas; los 4 rankings generales son la misma tabla ordenada de otra forma (6 %); (3) ningún contenido escrito a mano ni página de metodología. Además, el commit de Quiénes somos y Contacto (03/12) no estaba subido: AdSense revisó la web sin esas páginas.
+- Nueva página /metodologia/ (B-04) en `sobre_la_web.py`: qué mide cada cifra, regla de fiabilidad, fórmulas de los indicadores propios y sus límites, distritos y barrios, cómo se escriben los textos, comprobaciones y calendario. Enlazada desde el pie, el menú, el sitemap y la nota de «Qué dicen los datos» de cada ficha (que ahora dice «Texto calculado con reglas fijas…» y enlaza a la metodología).
+- Tests: 32 OK, 0 FALLA (el test de Quiénes somos y Contacto cubre también Metodología porque recorre `PAGINAS`). No probado en un navegador real.
+- Plan aprobado por Juan: artículos de análisis escritos a mano (B-58). No volver a pedir la revisión antes del 18/01/2027 (B-57).
+
 ## 03/12/2026: páginas «Quiénes somos» y «Contacto» (B-56, revisión de AdSense)
 - El correo de AdSense dice que estas dos secciones son imprescindibles. No existían: solo había aviso legal, privacidad y cookies.
 - Nuevo módulo `sobre_la_web.py`: /quienes-somos/ (qué es la web, fuentes, cómo trabajamos, licencia) y /contacto/ (correo, para qué escribir, qué no hacemos, privacidad). Sin formulario. Sin el nombre del titular (decisión del 22/11/2026): «Quiénes somos» enlaza al aviso legal; para mostrarlo, rellenar `QUIEN`.
