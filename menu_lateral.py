@@ -17,6 +17,7 @@ Da acceso desde cualquier página a todas las secciones y herramientas de la web
 import html
 
 import alquiler_barato
+import analisis
 import comparador_ciudades
 import descarga_datos
 import herramienta_sueldo
@@ -64,6 +65,7 @@ def _grupos(gw, todas):
         ("Rankings", [(f"rankings/{s}/", CORTOS.get(s, t)) for s, t in rankings], False),
         ("Dónde alquilar más barato", [(f"{alquiler_barato.CARPETA}/{cap['slug']}/", gw.nombre_comun(cap))
                                        for cap, _ in alquiler_barato.provincias(todas)], True),
+        ("Análisis", analisis.menu(), False),
         ("Sobre la web", sobre_la_web.menu(), False),
     ]
 

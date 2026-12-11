@@ -25,6 +25,7 @@ import alquiler_barato   # páginas de alquiler barato por comunidad y por provi
 import paginas_legales
 import sobre_la_web
 import descarga_datos   # descarga de datos en CSV y JSON (Fase 2, B-54)
+import analisis   # artículos de análisis escritos a mano (B-58)
 import menu_lateral   # menú lateral con todas las secciones (botón de tres rayas, 28/11/2026)
 
 base = Path(__file__).parent
@@ -287,7 +288,7 @@ def pie(root):
             '<p>Datos oficiales sobre el alquiler, la renta y la población de las ciudades de España.</p></div>'
             '<nav aria-label="Secciones"><p class="pie-tit">Explora</p><ul>'
             f'<li><a href="{root}#ciudades">Todas las ciudades</a></li><li><a href="{root}#rankings">Rankings</a></li>'
-            f'<li><a href="{root}comunidades/">Comunidades autónomas</a></li>{descarga_datos.enlace_pie(root)}</ul></nav>'
+            f'<li><a href="{root}comunidades/">Comunidades autónomas</a></li>{descarga_datos.enlace_pie(root)}{analisis.enlace_pie(root)}</ul></nav>'
             f'{legales}</div>'
             f"<p>Alquiler: Origen de los datos: Ministerio de Vivienda y Agenda Urbana (SERPAVI, datos de {ANIO}; actualizado el {FECHA_SERPAVI}). "
             "Renta y población: Elaboración propia con datos extraídos del sitio web del INE: www.ine.es "
@@ -729,7 +730,7 @@ def pagina_indice(todas, rank_n):
     N = len(todas)
     orden = sorted(todas, key=lambda c: c["rank"]["alquiler_pct_renta"])
     li = lambda arr: "".join(f'<li><a href="{c["slug"]}/">{esc(c["nombre"])}</a><strong>{pc(c["alquiler_pct_renta"])}</strong></li>' for c in arr)
-    tarjetas = "".join(f'<a class="card" href="rankings/{s}/"><strong>{esc(t)}</strong><span>{esc(df)}</span></a>' for s, k, t, df in RANKINGS) + rankings_temas.tarjetas(root) + alquiler_barato.tarjeta(root) + herramienta_sueldo.tarjeta(root) + comparador_ciudades.tarjeta(root) + mapa_precios.tarjeta(root) + descarga_datos.tarjeta(root)
+    tarjetas = "".join(f'<a class="card" href="rankings/{s}/"><strong>{esc(t)}</strong><span>{esc(df)}</span></a>' for s, k, t, df in RANKINGS) + rankings_temas.tarjetas(root) + alquiler_barato.tarjeta(root) + herramienta_sueldo.tarjeta(root) + comparador_ciudades.tarjeta(root) + mapa_precios.tarjeta(root) + descarga_datos.tarjeta(root) + analisis.tarjeta(root)
     lista = "".join(f'<li data-b="{esc(norm(c["nombre"] + " " + c["provincia"]))}"><a href="{c["slug"]}/">{esc(c["nombre"])}</a>'
                     f'<span>{esc(c["provincia"])}</span><strong>{pc(c["alquiler_pct_renta"])}</strong></li>'
                     for c in sorted(todas, key=lambda c: norm(c["nombre"])))
@@ -1238,6 +1239,7 @@ def main():
     urls_temas += mapa_precios.generar(sys.modules[__name__], todas)
     urls_temas += alquiler_barato.generar(sys.modules[__name__], todas)
     urls_temas += descarga_datos.generar(sys.modules[__name__], todas)
+    urls_temas += analisis.generar(sys.modules[__name__], todas)
     urls_temas += sobre_la_web.generar(sys.modules[__name__], todas)
     for c in todas:
         escribir(WEB / c["slug"] / "index.html", pagina_ciudad(c, todas, rank_n))
