@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 11/12/2026: sección de análisis (B-58) y primer artículo
+- Nuevo `analisis.py`: artículos redactados a mano con cifras leídas del JSON, en /analisis/<slug>/ con índice /analisis/, tarjeta en la portada, enlace en el pie, grupo «Análisis» en el menú, JSON-LD Article y sitemap. Solo se publica lo que tiene "publicado": True (los borradores se ven con ANALISIS_BORRADORES=1). Test: `tests/test_analisis.py` (avisa si cambia config.ANIO, porque los textos son de 2024).
+- Juan aprobó los 4 artículos y publicarlos uno por semana: 11/12 «Por qué el alquiler real es más bajo que el de los anuncios» (publicado); 18/12 alquiler frente a renta; 25/12 diferencia entre barrios; 01/01/2027 comprar o alquilar. Borradores en la carpeta del proyecto articulos/.
+- Hallazgos: alquiler €/m² +42 % y renta +40 % de 2015 a 2024 (mediana de 144 ciudades), pero el alquiler mensual solo sube más que la renta en 69 porque los pisos alquilados son más pequeños; en las 79 ciudades con 5+ distritos fiables, el alquiler pesa más en el tercio de distritos con menos renta.
+- Tests: 33 OK, 0 FALLA. No probado en un navegador real.
+
 ## 09/12/2026: AdSense rechaza la web por «contenido de poco valor»; página de metodología
 - Aviso de AdSense del 09/12/2026: «Contenido de poco valor». Diagnóstico: (1) web de 3 semanas con unos 10 clics a la semana (AdSense pide presencia constante e interés de los usuarios); (2) 151 de 196 páginas son fichas de plantilla y solo un 13 % de sus 5-gramas (números sustituidos) no se repite en más de 3 páginas; los 4 rankings generales son la misma tabla ordenada de otra forma (6 %); (3) ningún contenido escrito a mano ni página de metodología. Además, el commit de Quiénes somos y Contacto (03/12) no estaba subido: AdSense revisó la web sin esas páginas.
 - Nueva página /metodologia/ (B-04) en `sobre_la_web.py`: qué mide cada cifra, regla de fiabilidad, fórmulas de los indicadores propios y sus límites, distritos y barrios, cómo se escriben los textos, comprobaciones y calendario. Enlazada desde el pie, el menú, el sitemap y la nota de «Qué dicen los datos» de cada ficha (que ahora dice «Texto calculado con reglas fijas…» y enlaza a la metodología).
