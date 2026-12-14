@@ -98,7 +98,8 @@ def distritos(todas):
 
 
 # ------------------------------------------------------------------ piezas HTML
-def _pagina(gw, slug, titulo, desc, lead, claves, aviso, tabla, metodologia, variables, todas_rutas):
+def _pagina(gw, slug, titulo, desc, lead, claves, aviso, tabla, metodologia, variables, todas_rutas, titulo_google=None):
+    # Decisión de Juan (14/12/2026): el <title> lleva la cifra clave de la página (sin año), como las fichas de ciudad.
     root = "../../"
     titulo_a = f"{titulo} ({gw.ANIO})"
     otros = "".join(f'<li><a href="{root}rankings/{s}/">{gw.esc(t)}</a></li>' for s, t in todas_rutas if s != slug)
@@ -110,7 +111,7 @@ def _pagina(gw, slug, titulo, desc, lead, claves, aviso, tabla, metodologia, var
               f'<section><h2>Más rankings</h2><ul class="lnk">{otros}</ul></section>{gw.pie(root)}</main>')
     ruta = f"rankings/{slug}/"
     ld = [gw.dataset(titulo_a, desc, ruta, "España", variables), gw.migas([("Inicio", ""), (titulo, ruta)])]
-    return gw.head(titulo_a, desc, root, ruta, ld) + cuerpo + gw.fin(root)
+    return gw.head(titulo_google or titulo_a, desc, root, ruta, ld) + cuerpo + gw.fin(root)
 
 
 def _enl_ciudad(gw, c, root="../../", ancla=""):
@@ -191,7 +192,9 @@ def pagina_subida(gw, todas, rutas):
                             f"<strong>Renta del hogar {A0}-{A}:</strong> cambio en % de la renta neta media por hogar del INE en los mismos años, sin descontar la inflación.",
                             "<strong>Ciudades:</strong> solo las que tienen alquiler fiable (100 inmuebles o más) en los dos años comparados."])
     return _pagina(gw, "donde-mas-sube-el-alquiler", "Ciudades donde más ha subido el alquiler", desc, lead, claves,
-                   gw.aviso_turistico(), tabla, met, ["Cambio del alquiler mensual mediano", "Cambio de la renta neta media del hogar"], rutas)
+                   gw.aviso_turistico(), tabla, met, ["Cambio del alquiler mensual mediano", "Cambio de la renta neta media del hogar"], rutas,
+                   titulo_google=gw.primero_que_quepa([f"Dónde más sube el alquiler: +{gw.d(med)} % de media en {AÑOS_SUBIDA} años",
+                                                       f"Dónde más sube el alquiler: {gw.d(med)} % en {AÑOS_SUBIDA} años"], 60))
 
 
 # ------------------------------------------------------------------ 2. sueldo necesario
@@ -242,7 +245,9 @@ def pagina_sueldo(gw, todas, rutas):
                             "(puede haber más de un sueldo), no el salario de una persona.",
                             "<strong>Alquiler sobre renta:</strong> alquiler mediano × 12 ÷ renta neta media del hogar. Estimación propia y aproximada."])
     return _pagina(gw, "sueldo-para-vivir-de-alquiler", "Sueldo necesario para alquilar en cada ciudad", desc, lead, claves,
-                   gw.aviso_turistico(), tabla, met, ["Ingresos netos necesarios para el alquiler mediano", "Renta neta media del hogar"], rutas)
+                   gw.aviso_turistico(), tabla, met, ["Ingresos netos necesarios para el alquiler mediano", "Renta neta media del hogar"], rutas,
+                   titulo_google=gw.primero_que_quepa([f"Sueldo necesario para alquilar: de {gw.n(nec(orden[0]))} a {gw.n(nec(orden[-1]))} € al mes",
+                                                       f"Sueldo para alquilar: de {gw.n(nec(orden[0]))} a {gw.n(nec(orden[-1]))} € al mes"], 60))
 
 
 # ------------------------------------------------------------------ 3. distritos con más renta
@@ -307,7 +312,9 @@ def pagina_renta_distritos(gw, todas, rutas):
                             "<strong>Alquiler del distrito:</strong> no se muestra si hay menos de 30 inmuebles en la muestra (—); "
                             "con 30 a 99 inmuebles se marca con *."])
     return _pagina(gw, "barrios-con-mas-renta", "Barrios y distritos con más renta de España", desc, lead, claves,
-                   gw.aviso_turistico(), tabla, met, ["Renta neta media del hogar por distrito", "Renta neta media por persona"], rutas)
+                   gw.aviso_turistico(), tabla, met, ["Renta neta media del hogar por distrito", "Renta neta media por persona"], rutas,
+                   titulo_google=gw.primero_que_quepa([f"Barrios con más renta de España: hasta {gw.n(ds[0]['renta_hogar'])} € por hogar",
+                                                       f"Barrios con más renta: hasta {gw.n(ds[0]['renta_hogar'])} € por hogar"], 60))
 
 
 def _celdas_alquiler(gw, x, claves):
@@ -383,7 +390,9 @@ def pagina_alquiler_distritos(gw, todas, rutas):
                             "barrios, sus núcleos de población o sus calles principales; en la ficha de cada ciudad hay más detalle.",
                             "<strong>Fiabilidad:</strong> solo se incluyen distritos con 30 inmuebles o más en la muestra; con 30 a 99 se marcan con *."])
     return _pagina(gw, "barrios-con-el-alquiler-mas-caro", "Barrios y distritos con el alquiler más caro de España", desc, lead, claves,
-                   gw.aviso_turistico(), tabla, met, ["Alquiler mensual mediano por distrito", "Alquiler mediano por m² por distrito"], rutas)
+                   gw.aviso_turistico(), tabla, met, ["Alquiler mensual mediano por distrito", "Alquiler mediano por m² por distrito"], rutas,
+                   titulo_google=gw.primero_que_quepa([f"Barrios con el alquiler más caro de España: hasta {gw.n(ds[0]['alquiler_mes'])} €",
+                                                       f"Barrios con el alquiler más caro: hasta {gw.n(ds[0]['alquiler_mes'])} € al mes"], 60))
 
 
 # ------------------------------------------------------------------ 5. ciudades más jóvenes
@@ -429,7 +438,9 @@ def pagina_edad(gw, todas, rutas):
                             f"({gw.ANIO}): edad media, % de menores de 18 años, % de 65 años o más y tamaño medio del hogar.",
                             NOTA_ALQUILER, NOTA_RENTA])
     return _pagina(gw, "ciudades-mas-jovenes", "Ciudades más jóvenes y más envejecidas de España", desc, lead, claves,
-                   gw.aviso_turistico(), tabla, met, ["Edad media", "Población menor de 18 años", "Población de 65 años o más"], rutas)
+                   gw.aviso_turistico(), tabla, met, ["Edad media", "Población menor de 18 años", "Población de 65 años o más"], rutas,
+                   titulo_google=gw.primero_que_quepa([f"Ciudades más jóvenes de España: edad media desde {gw.d(cs[0]['edad_media'])} años",
+                                                       f"Ciudades más jóvenes: edad media desde {gw.d(cs[0]['edad_media'])} años"], 60))
 
 
 # ------------------------------------------------------------------ principal

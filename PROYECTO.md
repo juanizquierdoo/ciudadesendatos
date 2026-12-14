@@ -179,3 +179,7 @@ En paralelo, cuando Juan tenga el dominio: Fase 1 (publicar en GitHub Pages, pá
 - Diagnóstico y cambios en CHANGELOG. Hecho: /metodologia/ (en `sobre_la_web.py`, junto a Quiénes somos y Contacto).
 - Plan: Juan sube los commits (`git push`); artículos de análisis escritos a mano (B-58, aprobado); revisar los 4 rankings casi duplicados con Search Console (B-59); volver a pedir la revisión no antes del 18/01/2027 y con las condiciones de B-57. No pulsar «Confirmo que he resuelto los problemas» antes.
 
+
+## Títulos con cifra clave (14/12/2026)
+- Decisión de Juan: el <title> de rankings y de "alquiler barato" lleva la cifra clave de la página, sin año (como las fichas). Se calcula en `pagina_ranking` (generar_web.py), en `_pagina(..., titulo_google=)` (rankings_temas.py) y en alquiler_barato.py. Medir el CTR en Search Console a partir de mediados de enero.
+- Resumen semanal de Search Console: cada lunes en el hilo del proyecto; historial en la carpeta del proyecto `resumen-semanal/`.

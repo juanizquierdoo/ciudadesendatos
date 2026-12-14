@@ -244,11 +244,11 @@ def pagina_provincia(gw, cap, otras, provs, todas):
 
     aviso = gw.aviso_turistico() if cc and cc.get("cod_ccaa") in gw.CCAA_COSTA else ""
     ruta = f"{CARPETA}/{cap['slug']}/"
-    titulo = f"Dónde alquilar más barato en {corto}: barrios y alrededores"
-    if len(titulo) > 60:
-        titulo = f"Alquiler barato en {corto}: barrios y alrededores"
-    if len(titulo) > 60:
-        titulo = f"Alquiler barato en {corto} y su provincia"
+    # Decisión de Juan (14/12/2026): el <title> lleva la cifra clave (sin año).
+    desde = n(bd['alquiler_mes'])
+    titulo = gw.primero_que_quepa([f"Alquiler barato en {corto}: barrios desde {desde} € al mes",
+                                   f"Alquiler barato en {corto}: desde {desde} € al mes",
+                                   f"Alquiler barato en {corto} y su provincia"], 60)
     # Decisión de Juan (27/11/2026): el H1 va sin año, porque Google a veces usa el H1 como título del resultado.
     h1 = f"Dónde alquilar más barato en {nom} y su provincia"
     desc = (f"Distritos más baratos de {corto} (desde {n(bd['alquiler_mes'])} €/mes) y "
@@ -380,8 +380,10 @@ def pagina_ccaa(gw, todas, provs, rutas):
                                "Los municipios más pequeños no aparecen, aunque alguno pueda ser más barato.",
                                "<strong>Distritos:</strong> distritos censales del INE con 30 pisos o más en la muestra; de 30 a 99, con *.",
                                "<strong>Toda la comunidad:</strong> alquiler mediano de todos los municipios de la comunidad (hoja de comunidades del SERPAVI)."])
+    tg = gw.primero_que_quepa([f"Ciudad más barata para alquilar en cada comunidad: desde {eur(p0['barata']['alquiler_mes'])}",
+                               f"Ciudad más barata de cada comunidad: desde {eur(p0['barata']['alquiler_mes'])} al mes"], 60)
     return rt._pagina(gw, SLUG_CCAA, TITULO_CCAA, desc, lead, claves, gw.aviso_turistico(), tabla, met,
-                      ["Alquiler mensual mediano por ciudad", "Alquiler mensual mediano por distrito"], rutas)
+                      ["Alquiler mensual mediano por ciudad", "Alquiler mensual mediano por distrito"], rutas, titulo_google=tg)
 
 
 # ------------------------------------------------------------------ principal

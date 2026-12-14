@@ -704,7 +704,15 @@ def pagina_ranking(slug, clave, titulo, def_, todas, rank_n):
     ruta = f"rankings/{slug}/"
     ld = [dataset(f"{titulo} ({ANIO})", desc, ruta, "España", [ETIQ[clave]]),
           migas([("Inicio", ""), (titulo, ruta)])]
-    return head(f"{titulo} ({ANIO})", desc, root, ruta, ld) + cuerpo + fin(root)
+    # Decisión de Juan (14/12/2026): el <title> lleva la cifra clave (sin año).
+    vals = [c[clave] for c in todas if c.get(clave) is not None]
+    lo, hi = min(vals), max(vals)
+    cifra = {"alquiler_pct_renta": f"hasta el {pc(hi)} de la renta", "alquiler_mes": f"de {n(lo)} a {n(hi)} € al mes",
+             "eur_m2": f"de {d(lo, 1)} a {d(hi, 1)} €/m²", "renta_hogar": f"de {n(lo)} a {n(hi)} € al año"}[clave]
+    corto = {"alquiler_pct_renta": "Peso del alquiler por ciudad", "alquiler_mes": "Alquiler más caro y más barato",
+             "eur_m2": "Alquiler por m² por ciudad", "renta_hogar": "Renta por hogar por ciudad"}[clave]
+    titulo_google = primero_que_quepa([f"{titulo}: {cifra}", f"{corto}: {cifra}"], 60)
+    return head(titulo_google, desc, root, ruta, ld) + cuerpo + fin(root)
 
 
 # ------------------------------------------------------------------ aviso de zonas turísticas (B-13)

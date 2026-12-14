@@ -305,3 +305,7 @@ No se ha cambiado ningún script del pipeline, ningún dato ni la web.
 ## 28/11/2026: precio de compra en cada ficha (Fase 3, módulo 2)
 - Nuevo `precio_vivienda.py` (valor tasado de la vivienda libre por municipios, Ministerio de Transportes; FUENTES.md fuente 11). Sección «Precio de la vivienda en venta en <ciudad>» (#compra) en las 151 fichas: valor tasado del 2.º trimestre de 2026 con puesto y mediana, cambio en un año y desde 2019, piso tipo, rentabilidad bruta del alquiler y veces la renta (2024, estimaciones propias), gráfico y tabla del 2.º trimestre de 2015 a 2026. Comparador: 3 filas (grupo «Compra»). Pie: cita del Ministerio de Transportes.
 - Tests: nuevo `tests/test_precio_vivienda.py` (coteja el extracto con el Excel, referencias de Madrid 5.418,4, Valencia 2.972,8 y Valladolid 1.946,5 €/m²). 28 OK, 0 FALLA. Valores de referencia de alquiler y renta sin cambios. No probado en un navegador real.
+
+## 14/12/2026 - Títulos con la cifra clave
+- El <title> de los 10 rankings, de "Ciudad más barata de cada comunidad" y de las páginas "Alquiler barato" lleva la cifra clave de la página (sin año), como las fichas de ciudad. Motivo: en Search Console estas páginas salían en primera página (posición 6-8) con muy pocos clics. El H1, la descripción y los datos estructurados no cambian.
+- Medir en Search Console 3-4 semanas después si sube el porcentaje de clics (CTR) de estas páginas.
