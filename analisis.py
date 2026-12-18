@@ -329,7 +329,7 @@ ARTICULOS = [
      "lead": "Del alquiler de los contratos declarados y la renta de los hogares del INE, ciudad a ciudad.",
      "fecha": "2026-12-18",
      "cuerpo": _alquiler_vs_renta,
-     "publicado": False},
+     "publicado": True},
     {"slug": "diferencia-de-alquiler-entre-barrios",
      "h1": "El barrio importa: cuánto cambia el alquiler dentro de cada ciudad",
      "titulo": "Cuánto cambia el alquiler entre barrios de una misma ciudad",

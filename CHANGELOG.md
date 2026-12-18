@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 18/12/2026: artículo 2 de análisis publicado
+- «¿Ha subido el alquiler más que los sueldos?» en /analisis/alquiler-frente-a-renta/ (B-58, uno por semana). Generado y publicado desde la sesión en la nube porque el ordenador de Juan no estaba conectado.
+
 ## 11/12/2026: sección de análisis (B-58) y primer artículo
 - Nuevo `analisis.py`: artículos redactados a mano con cifras leídas del JSON, en /analisis/<slug>/ con índice /analisis/, tarjeta en la portada, enlace en el pie, grupo «Análisis» en el menú, JSON-LD Article y sitemap. Solo se publica lo que tiene "publicado": True (los borradores se ven con ANALISIS_BORRADORES=1). Test: `tests/test_analisis.py` (avisa si cambia config.ANIO, porque los textos son de 2024).
 - Juan aprobó los 4 artículos y publicarlos uno por semana: 11/12 «Por qué el alquiler real es más bajo que el de los anuncios» (publicado); 18/12 alquiler frente a renta; 25/12 diferencia entre barrios; 01/01/2027 comprar o alquilar. Borradores en la carpeta del proyecto articulos/.
